@@ -27,6 +27,7 @@ UA_BROWSER = ("Mozilla/5.0 (Linux; Android 14; SM-A155F) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36")
 TIMEOUT = 45
 PER_STORE_CAP = 12
+MIN_OK_STORES = 3   # أقل من كده منكتبش ملف جديد: الملف القديم أحسن من ملف ناقص
 
 STORES = [
     {"id": "amazon", "name": "أمازون مصر", "kind": "amazon", "ua": "browser",
@@ -473,9 +474,10 @@ def main():
     print("خصومات اتأكدنا منها: %d" % len(drops))
 
     ok_stores = [s for s in stores if s["ok"]]
-    if not products:
-        # مفيش أي حاجة اتجابت: منكتبش prices.json فاضي
-        print("كل المتاجر فشلت — prices.json سايب زي ما هو")
+    if len(ok_stores) < MIN_OK_STORES:
+        # دورة ناقصة: منكتبش prices.json ناقص، الملف القديم يفضل زي ما هو
+        print("متاجر ناجحة %d من %d — prices.json سايب زي ما هو"
+              % (len(ok_stores), len(stores)))
         return 0
 
     out = {
