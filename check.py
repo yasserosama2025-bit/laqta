@@ -337,6 +337,11 @@ def find_drops(pool, prev):
             before = float(old["price"])
         except Exception:
             continue
+        pct = (before - it["price"]) / before if before else 0
+        amount = before - it["price"]
+        # تنفيس الضوضاء: فرق أقل من ١٪ وأقل من ٥ جنيه مش "نزل السعر" بالنسباله
+        if pct < 0.01 and amount < 5:
+            continue
         if before > it["price"] > 0:
             d = dict(it)
             d["prev_price"] = round(before, 2)
