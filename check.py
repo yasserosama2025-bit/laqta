@@ -22,19 +22,21 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
-UA = "LaqtaOffersBot/1.0 (+https://github.com/yasserosama2025-bit/laqta)"
+UA_BOT = "LaqtaOffersBot/1.0 (+https://github.com/yasserosama2025-bit/laqta)"
+UA_BROWSER = ("Mozilla/5.0 (Linux; Android 14; SM-A155F) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36")
 TIMEOUT = 45
 PER_STORE_CAP = 12
 
 STORES = [
-    {"id": "amazon", "name": "أمازون مصر", "kind": "amazon",
+    {"id": "amazon", "name": "أمازون مصر", "kind": "amazon", "ua": "browser",
      "url": "https://www.amazon.eg/deals"},
-    {"id": "noon", "name": "نون", "kind": "generic",
+    {"id": "noon", "name": "نون", "kind": "generic", "ua": "browser",
      "url": "https://www.noon.com/egypt-ar/deals/",
      "link_re": r'href="(/egypt-ar/[^"\s]+?/p/?)"'},
-    {"id": "jumia", "name": "جوميا", "kind": "jumia",
+    {"id": "jumia", "name": "جوميا", "kind": "jumia", "ua": "bot",
      "url": "https://www.jumia.com.eg/ar/deals/"},
-    {"id": "carrefour", "name": "كارفور مصر", "kind": "generic",
+    {"id": "carrefour", "name": "كارفور مصر", "kind": "generic", "ua": "browser",
      "url": "https://www.carrefouregypt.com/mafegy/ar/c/promo-big-discounts",
      "link_re": r'href="(/mafegy/ar/[^"\s]+?/p/\d+)"'},
     {"id": "raya", "name": "راية شوب", "kind": "raya",
@@ -52,10 +54,10 @@ def now():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def fetch(url, data=None, headers=None, tries=2):
+def fetch(url, data=None, headers=None, ua=None, tries=2):
     """GET/POST مع إعادة محاولة واحدة. بيرجع (status, text)."""
     hdrs = {
-        "User-Agent": UA,
+        "User-Agent": ua or UA_BOT,
         "Accept-Language": "ar-EG,ar;q=0.9,en;q=0.8",
         "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
     }
@@ -214,18 +216,25 @@ def parse_generic(html, store, link_re, site):
 def check_store(s):
     sid = s["id"]
     started = now()
+    ua_main = UA_BOT if s.get("ua") == "bot" else UA_BROWSER
+    ua_alt = UA_BROWSER if s.get("ua") == "bot" else UA_BOT
     if s["kind"] == "raya":
         body = json.dumps({
-            "query": "{products(pageSize:%d){items{name sku url_key "
+            "query": "{products(search:\"\",pageSize:%d){items{name sku url_key "
                      "price_range{minimum_price{final_price{value currency}}}}}}"
                      % (PER_STORE_CAP * 2)
         }).encode("utf-8")
-        status, text = fetch(s["url"], data=body,
+        status, text = fetch(s["url"], data=body, ua=ua_main,
                              headers={"Content-Type": "application/json"})
         items = parse_raya(status, text) if status == 200 else []
-        note = "" if items else "GraphQL رجع %s بدون منتجات" % status
+        note = "" if items else "GraphQL رجع %s: %s" % (status, text[:160])
     else:
-        status, text = fetch(s["url"])
+        status, text = fetch(s["url"], ua=ua_main)
+        if status != 200:
+            # بعض المتاجر بتبلوك يوزر-إيجنت وبتسمح بواحد تاني
+            st2, text2 = fetch(s["url"], ua=ua_alt)
+            if st2 == 200:
+                status, text = st2, text2
         if s["kind"] == "amazon":
             items = parse_amazon(text)
         elif s["kind"] == "jumia":
