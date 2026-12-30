@@ -31,14 +31,12 @@ PER_STORE_CAP = 12
 STORES = [
     {"id": "amazon", "name": "أمازون مصر", "kind": "amazon", "ua": "browser",
      "url": "https://www.amazon.eg/deals"},
-    {"id": "noon", "name": "نون", "kind": "generic", "ua": "browser",
-     "url": "https://www.noon.com/egypt-ar/deals/",
-     "link_re": r'href="(/egypt-ar/[^"\s]+?/p/?)"'},
+    {"id": "noon", "name": "نون", "kind": "noon", "ua": "browser",
+     "url": "https://www.noon.com/egypt-ar/home-and-kitchen/appliances-deals/"},
     {"id": "jumia", "name": "جوميا", "kind": "jumia", "ua": "bot",
      "url": "https://www.jumia.com.eg/ar/deals/"},
-    {"id": "carrefour", "name": "كارفور مصر", "kind": "generic", "ua": "browser",
-     "url": "https://www.carrefouregypt.com/mafegy/ar/c/promo-big-discounts",
-     "link_re": r'href="(/mafegy/ar/[^"\s]+?/p/\d+)"'},
+    {"id": "carrefour", "name": "كارفور مصر", "kind": "carrefour", "ua": "browser",
+     "url": "https://www.carrefouregypt.com/mafegy/ar/c/promo-big-discounts"},
     {"id": "raya", "name": "راية شوب", "kind": "raya",
      "url": "https://api-rayashop.global.ssl.fastly.net/graphql",
      "site": "https://www.rayashop.com/ar/"},
@@ -131,6 +129,51 @@ def make_item(store, title, url, price, site=None):
 
 
 # ---------- per-store parsers ----------
+def parse_noon(html):
+    """نون: كل منتج في بلوك يبدأ بـ catalog_sku جوه بيانات الصفحة."""
+    out, seen = [], set()
+    parts = html.split('catalog_sku:"')[1:]
+    for part in parts:
+        seg = part.split('catalog_sku:"')[0][:2500]
+        sku = seg.split('"', 1)[0]
+        base = re.search(r'sku:"([^"]{3,40})"', seg)
+        if base:
+            sku = base.group(1)
+        n = re.search(r'name:"([^"]{5,200})"', seg)
+        u = re.search(r'url:"([^"]{5,200})"', seg)
+        sp = re.search(r'sale_price:(\d+(?:\.\d+)?)', seg)
+        pp = re.search(r'\bprice:(\d+(?:\.\d+)?)', seg)
+        price = sp.group(1) if sp else (pp.group(1) if pp else None)
+        if not (sku and n and u and price):
+            continue
+        url = "https://www.noon.com/egypt-ar/%s/%s/p/" % (u.group(1), sku)
+        if url in seen:
+            continue
+        seen.add(url)
+        it = make_item("noon", clean(n.group(1)), url, float(price))
+        if it:
+            out.append(it)
+    return out
+
+
+def parse_carrefour(html):
+    """كارفور: لينك المنتج + السعر بعد علامة EGP جوه نفس الكارت."""
+    out, seen = [], set()
+    for m in re.finditer(r'href="(/mafegy/ar/[^"]*?/p/\d+)[^"]*"[^>]*>(.*?)</a>', html, re.S):
+        url = "https://www.carrefouregypt.com" + m.group(1)
+        if url in seen:
+            continue
+        seen.add(url)
+        title = clean(m.group(2))
+        w = html[m.end():m.end() + 1500]
+        p = re.search(r'EGP</span><span[^>]*>([\d.,]+)', w)
+        it = make_item("carrefour", title, url, num(p.group(1)) if p else None)
+        if it:
+            out.append(it)
+    return out
+
+
+
 
 def parse_amazon(html):
     out = []
@@ -239,6 +282,10 @@ def check_store(s):
             items = parse_amazon(text)
         elif s["kind"] == "jumia":
             items = parse_jumia(text)
+        elif s["kind"] == "noon":
+            items = parse_noon(text)
+        elif s["kind"] == "carrefour":
+            items = parse_carrefour(text)
         else:
             items = parse_generic(text, sid, s["link_re"], s.get("site", ""))
         note = "" if items else "اتفتحت %s بايت لكن مفيش منتجات مستخرجة" % len(text)
