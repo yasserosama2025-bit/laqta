@@ -141,17 +141,22 @@ def parse_noon(html):
     for part in parts:
         seg = part.split('catalog_sku:"')[0][:2500]
         sku = seg.split('"', 1)[0]
-        base = re.search(r'sku:"([^"]{3,40})"', seg)
+        base = re.search(r'[,{]sku:"([^"]{3,40})"', seg)
         if base:
             sku = base.group(1)
         n = re.search(r'name:"([^"]{5,200})"', seg)
-        u = re.search(r'url:"([^"]{5,200})"', seg)
+        # لازم الفاصلة قبل url عشان ما نلقطش image_url
+        u = re.search(r'[,{]url:"([^"]{5,200})"', seg)
         sp = re.search(r'sale_price:(\d+(?:\.\d+)?)', seg)
         pp = re.search(r'\bprice:(\d+(?:\.\d+)?)', seg)
         price = sp.group(1) if sp else (pp.group(1) if pp else None)
         if not (sku and n and u and price):
             continue
-        url = "https://www.noon.com/egypt-ar/%s/%s/p/" % (u.group(1), sku)
+        slug = u.group(1)
+        # الـslug لازم يكون جزء مسار، مش رابط كامل ولا صورة
+        if "://" in slug or "/" in slug:
+            continue
+        url = "https://www.noon.com/egypt-ar/%s/%s/p/" % (slug, sku)
         if url in seen:
             continue
         seen.add(url)
