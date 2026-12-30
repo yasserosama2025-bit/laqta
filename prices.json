@@ -1,7 +1,139 @@
 {
- "updated_at": "2026-12-30T07:08:14Z",
+ "updated_at": "2026-12-30T07:13:20Z",
  "schema": 1,
  "products": [
+  {
+   "id": "24e691662ced3c9b",
+   "store": "amazon",
+   "title": "ماكينة تحضير القهوة ريتش سبين برو من اوكا، نحاسي، ستانلس ستيل",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D9%86%D8%AD%D8%A7%D8%B3%D9%8A%D8%8C-%D8%B3%D8%AA%D8%A7%D9%86%D9%84%D8%B3/dp/B0D3HWTBK7",
+   "price": 5027.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
+  {
+   "id": "90d13686e1a5aba7",
+   "store": "amazon",
+   "title": "ماكينة تحضير القهوة التركية مينيو OK0050-04 بلوحة تحكم رقمية مع خاصية الإيقاف التلقائي وبسعة 5 أكواب وقدرة كهربائية من 360 إلى 420 وات من ارزوم اوكا، أسود ونحاس",
+   "url": "https://www.amazon.eg/%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-OK0050-04-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%8A-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D8%B1%D8%B2%D9%88%D9%85/dp/B0GTLCZWVQ",
+   "price": 3098.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
+  {
+   "id": "cd4afb9858fb1a1c",
+   "store": "amazon",
+   "title": "ماكينة تحضير اسبريسو شبه اوتوماتيك من شاومي، مضخة بقوة 20 بار، خزان 0.9 لتر، تصميم صغير، 1350 وات",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A7%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83-%D8%B4%D8%A7%D9%88%D9%85%D9%8A%D8%8C/dp/B0F63Y5YLV",
+   "price": 7600.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
+  {
+   "id": "aff4ea487d780d4d",
+   "store": "amazon",
+   "title": "ماكينة قهوة فيليبس التركية - نكهة تقليدية مع وظيفة الطهي على الجمر. سعة 4 أكواب. مستشعرات ارتفاع درجة الحرارة + مقاومة التدفق الزائد. لوحة تحكم تعمل باللمس، أسو",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D9%82%D9%87%D9%88%D8%A9-%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D8%B3-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%85%D8%B3%D8%AA%D8%B4%D8%B9%D8%B1%D8%A7%D8%AA/dp/B0CNW7VGW4",
+   "price": 2825.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
+  {
+   "id": "cadf332d8cae0901",
+   "store": "amazon",
+   "title": "ماكينة تحضير اسبريسو سولو ام شبه أوتوماتيكية من اوكا، أسود كوبر، OK0032-04",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A3%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9-OK0032-04/dp/B0DSJS79Q2",
+   "price": 11940.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
+  {
+   "id": "c30d4eaab1c4df31",
+   "store": "amazon",
+   "title": "ماكينة صنع القهوة ديكا ستايل موديل EC 685.M من ديلونجي",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D8%B3%D8%AA%D8%A7%D9%8A%D9%84-%D9%85%D9%88%D8%AF%D9%8A%D9%84-%D8%AF%D9%8A%D9%84%D9%88%D9%86%D8%AC%D9%8A/dp/B0915K949D",
+   "price": 8399.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
+  {
+   "id": "81f538e3126dd908",
+   "store": "amazon",
+   "title": "ماكينة تحضير إسبريسو سولو ام شبه أوتوماتيكية من اوكا، أسود كروم، OK0032-05",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D8%A5%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A3%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9-OK0032-05/dp/B0DSJR2TXW",
+   "price": 12090.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
+  {
+   "id": "8b491a24f43e8240",
+   "store": "amazon",
+   "title": "ارزوم اوكا ماكينة تحضير الاسبريسو شبه الاوتوماتيكية OK0034 - (مع فوهة بخار) اسود - نحاسي",
+   "url": "https://www.amazon.eg/%D8%A7%D8%B1%D8%B2%D9%88%D9%85-%D8%A7%D9%88%D9%83%D8%A7-%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A7%D9%84%D8%A7%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9/dp/B0DSJQYY8H",
+   "price": 10680.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
+  {
+   "id": "f52b72c3bac61a57",
+   "store": "amazon",
+   "title": "ماكينة تحضير القهوة التركي اليت اوتوماتيك موديل Ok0040-20 من اورزم اوكا، أسود وكروم",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A-%D8%A7%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83-Ok0040-20/dp/B0FH5G26VP",
+   "price": 14977.2,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
+  {
+   "id": "4fbdd3b4ecd0bb26",
+   "store": "amazon",
+   "title": "ماكينة تحضير القهوة التركية من فيليبس سلسلة 5000-735 واط، سعة 4 اكواب، وظيفة تحضير بطيئة، مؤشر جاهز، ايقاف تلقائي، اسود وبرونزي - HDA150 62",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-5000-735-%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%8A%D8%8C-%D9%88%D8%A8%D8%B1%D9%88%D9%86%D8%B2%D9%8A/dp/B0CSDZ4CQC",
+   "price": 2873.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
+  {
+   "id": "ad506f126d831b38",
+   "store": "amazon",
+   "title": "ماكينة صنع قهوة أوتوماتيكية بالكامل EXAM440.55.BG ريفيليا من ديلونجي، للاتيه كريما ساخن، صانع رغوة حليب أوتوماتيكي من الحبوب إلى الكوب، 16 وصفة قهوة، تصميم صغير",
+   "url": "https://www.amazon.eg/%D8%A3%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-EXAM440-55-BG-%D8%AF%D9%8A%D9%84%D9%88%D9%86%D8%AC%D9%8A%D8%8C-%D8%A3%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A/dp/B0CK4R2WR5",
+   "price": 66999.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
+  {
+   "id": "d41245abd8359c69",
+   "store": "amazon",
+   "title": "ماكينة قهوة باريستا ديديكا ديو EC890.GR من ديلونجي بمضخة، للاسبريسو والقهوة الباردة، ماكينة يدوية مع عصا بخار لفن اللاتيه، عرض 15 سم، 2 اسبريسو، شاشة لمس، لأكوا",
+   "url": "https://www.amazon.eg/EC890-GR-%D8%AF%D9%8A%D9%84%D9%88%D9%86%D8%AC%D9%8A-%D9%84%D9%84%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9%D8%8C-%D8%A7%D9%84%D9%84%D8%A7%D8%AA%D9%8A%D9%87%D8%8C/dp/B0DWFVBL9V",
+   "price": 12900.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:11:36Z"
+  },
   {
    "id": "45763fe9250372ed",
    "store": "jumia",
@@ -11,7 +143,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
   },
   {
    "id": "b72a5efd873817fa",
@@ -22,7 +154,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
   },
   {
    "id": "e59830d61b41b82c",
@@ -33,7 +165,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
   },
   {
    "id": "b4816329cede469f",
@@ -44,7 +176,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
   },
   {
    "id": "089366c07fc1ec4e",
@@ -55,7 +187,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
   },
   {
    "id": "7301069c8ad58a4f",
@@ -66,7 +198,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
   },
   {
    "id": "6e34f572657e2ea5",
@@ -77,7 +209,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
   },
   {
    "id": "0d2c29568060eebe",
@@ -88,7 +220,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
   },
   {
    "id": "197b0ba6778f7f51",
@@ -99,7 +231,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
   },
   {
    "id": "685a7e6e8d62b977",
@@ -110,7 +242,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
   },
   {
    "id": "669ef88110bdd816",
@@ -121,7 +253,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
   },
   {
    "id": "345e8857e514aec1",
@@ -132,29 +264,161 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:08:10Z"
+   "checked_at": "2026-12-30T07:13:18Z"
+  },
+  {
+   "id": "300f2dee668fb8ef",
+   "store": "raya",
+   "title": "MediaTech Normal & Cold Water Dispenser, 2 Taps, Grey - MT-WD2530S",
+   "url": "https://www.rayashop.com/ar/mediatech-normal-cold-water-dispenser-2-taps-grey-mt-wd2530s-3",
+   "price": 5999.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
+  },
+  {
+   "id": "14efc389ad0a7bfb",
+   "store": "raya",
+   "title": "MediaTech Desktop Hot, Cold & Normal Water Dispenser, 3 Taps, Black - MT-WD2535D",
+   "url": "https://www.rayashop.com/ar/mediatech-desktop-hot-cold-normal-water-dispenser-3-taps-black-mt-wd2535d-2",
+   "price": 5499.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
+  },
+  {
+   "id": "245ae91110ec40e7",
+   "store": "raya",
+   "title": "MediaTech Desktop Hot, Cold & Normal Water Dispenser, 3 Taps, Silver - MT-WD2529D",
+   "url": "https://www.rayashop.com/ar/mediatech-desktop-hot-cold-normal-water-dispenser-3-taps-silver-mt-wd2529d-1",
+   "price": 5499.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
+  },
+  {
+   "id": "38ff4c9c9875cd8f",
+   "store": "raya",
+   "title": "MediaTech Hot, Cold & Normal Water Dispenser with Cabinet, 3 Taps, Black - MT-WD2587R",
+   "url": "https://www.rayashop.com/ar/mediatech-hot-cold-normal-water-dispenser-with-cabinet-3-taps-black-mt-wd2587r-6223004636882-dream2000-0a90b0fb-92177edb",
+   "price": 6999.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
+  },
+  {
+   "id": "88fc93dc3e115e5d",
+   "store": "raya",
+   "title": "MediaTech Hot, Cold & Normal Water Dispenser With Cabinet, 3 Taps, Black - MT-WD2533C",
+   "url": "https://www.rayashop.com/ar/mediatech-hot-cold-normal-water-dispenser-with-cabinet-3-taps-black-mt-wd2533c-mt-wd2533c-black-nidc-mt-wd2533c-6e40c865",
+   "price": 6499.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
+  },
+  {
+   "id": "19ba2ca411497d19",
+   "store": "raya",
+   "title": "MediaTech Sandwich Maker, 700 Watt, Black - MT-SM209",
+   "url": "https://www.rayashop.com/ar/mediatech-sandwich-maker-700-watt-black-mt-sm209-1-756961f0",
+   "price": 1250.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
+  },
+  {
+   "id": "ed542a8e92fe3c0c",
+   "store": "raya",
+   "title": "MediaTech Stainless Steel Electric Kettle, 1.7 Liter, 2200 Watt, Stainless Steel - MT-KS400",
+   "url": "https://www.rayashop.com/ar/mediatech-stainless-steel-electric-kettle-17-liter-2200-watt-stainless-steel-mt-ks400-4-mt-ks400-8d399874",
+   "price": 1799.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
+  },
+  {
+   "id": "98e53db65fd98b17",
+   "store": "raya",
+   "title": "MediaTech Glass Electric Kettle, 1.7 Liter, 1850-2200 Watt, Black - MT-KP800",
+   "url": "https://www.rayashop.com/ar/mediatech-glass-electric-kettle-17-liter-1850-2200-watt-black-mt-kp800-1-68e989f4",
+   "price": 1499.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
+  },
+  {
+   "id": "79d013141ed02fb0",
+   "store": "raya",
+   "title": "MediaTech Digital Touch Stainless Steel Electric Kettle, 1.7 Liter, 2200 Watt, Black - MT-KDS001",
+   "url": "https://www.rayashop.com/ar/mediatech-digital-touch-stainless-steel-electric-kettle-17-liter-2200-watt-black-mt-kds001-1-1f30a8fa",
+   "price": 2299.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
+  },
+  {
+   "id": "d0b3a69e90e4e47c",
+   "store": "raya",
+   "title": "MediaTech Kettle, 1.7 Liter, 2200 Watt, White - MT-K199",
+   "url": "https://www.rayashop.com/ar/mediatech-kettle-17-liter-2200-watt-white-mt-k199-9874-66f9a297",
+   "price": 699.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
+  },
+  {
+   "id": "e9998b28b0276f91",
+   "store": "raya",
+   "title": "MediaTech Turbo Mix Hand Blender, 700ml, 500 Watt, White - MT-HB26",
+   "url": "https://www.rayashop.com/ar/mediatech-turbo-mix-hand-blender-700ml-500-watt-white-mt-hb26-1-2c977f2b",
+   "price": 999.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
+  },
+  {
+   "id": "f4d13b9469c2b63b",
+   "store": "raya",
+   "title": "MediaTech 5-In-1 Stainless Steel Hand Blender With Chopper, 700 Watt - MT-HB14",
+   "url": "https://www.rayashop.com/ar/mediatech-5-in-1-stainless-steel-hand-blender-with-chopper-700-watt-mt-hb14-24439-3a2ed7a3",
+   "price": 1499.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:13:20Z"
   }
  ],
  "stores": [
   {
    "store": "amazon",
    "name": "أمازون مصر",
-   "ok": false,
-   "http": 503,
-   "items": 0,
-   "note": "اتفتحت 3385 بايت لكن مفيش منتجات مستخرجة",
-   "checked_at": "2026-12-30T07:06:26Z",
-   "started_at": "2026-12-30T07:06:22Z"
+   "ok": true,
+   "http": 200,
+   "items": 12,
+   "note": "",
+   "checked_at": "2026-12-30T07:11:36Z",
+   "started_at": "2026-12-30T07:11:31Z"
   },
   {
    "store": "noon",
    "name": "نون",
    "ok": false,
-   "http": 0,
+   "http": 404,
    "items": 0,
-   "note": "اتفتحت 42 بايت لكن مفيش منتجات مستخرجة",
-   "checked_at": "2026-12-30T07:07:59Z",
-   "started_at": "2026-12-30T07:06:26Z"
+   "note": "اتفتحت 163213 بايت لكن مفيش منتجات مستخرجة",
+   "checked_at": "2026-12-30T07:13:13Z",
+   "started_at": "2026-12-30T07:11:36Z"
   },
   {
    "store": "jumia",
@@ -163,30 +427,30 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T07:08:10Z",
-   "started_at": "2026-12-30T07:07:59Z"
+   "checked_at": "2026-12-30T07:13:18Z",
+   "started_at": "2026-12-30T07:13:13Z"
   },
   {
    "store": "carrefour",
    "name": "كارفور مصر",
    "ok": false,
-   "http": 403,
+   "http": 200,
    "items": 0,
-   "note": "اتفتحت 427 بايت لكن مفيش منتجات مستخرجة",
-   "checked_at": "2026-12-30T07:08:13Z",
-   "started_at": "2026-12-30T07:08:10Z"
+   "note": "اتفتحت 675123 بايت لكن مفيش منتجات مستخرجة",
+   "checked_at": "2026-12-30T07:13:19Z",
+   "started_at": "2026-12-30T07:13:18Z"
   },
   {
    "store": "raya",
    "name": "راية شوب",
-   "ok": false,
+   "ok": true,
    "http": 200,
-   "items": 0,
-   "note": "GraphQL رجع 200 بدون منتجات",
-   "checked_at": "2026-12-30T07:08:14Z",
-   "started_at": "2026-12-30T07:08:13Z"
+   "items": 12,
+   "note": "",
+   "checked_at": "2026-12-30T07:13:20Z",
+   "started_at": "2026-12-30T07:13:19Z"
   }
  ],
- "stores_ok": 1,
+ "stores_ok": 3,
  "stores_total": 5
 }
