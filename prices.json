@@ -1,0 +1,192 @@
+{
+ "updated_at": "2026-12-30T07:08:14Z",
+ "schema": 1,
+ "products": [
+  {
+   "id": "45763fe9250372ed",
+   "store": "jumia",
+   "title": "Arion مدفأة كوارتز ماكس برو 1600 واط - 50 هرتز، AR-301Q",
+   "url": "https://www.jumia.com.eg/ar/arion-max-pro-1600w-quartz-heater-instant-warmth-energy-efficient-model-ar-301q-133889728.html",
+   "price": 849.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "id": "b72a5efd873817fa",
+   "store": "jumia",
+   "title": "Arion غلاية أريون الكهربائية الزجاجية سعة 2.2 لتر، AR-1224",
+   "url": "https://www.jumia.com.eg/ar/arion-electric-glass-kettle-2.2l-ar-1224-133645424.html",
+   "price": 569.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "id": "e59830d61b41b82c",
+   "store": "jumia",
+   "title": "Arion مكواة بخار سيراميك من أريون، 3000 واط، AR-606",
+   "url": "https://www.jumia.com.eg/ar/arion-ceramic-steam-iron-3000w-ar-606-133633376.html",
+   "price": 1499.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "id": "b4816329cede469f",
+   "store": "jumia",
+   "title": "Arion خلاط يدوي 3×1- 900 واط موديل AR-3in1",
+   "url": "https://www.jumia.com.eg/ar/arion-hand-blender-31-900watt-model-ar-3in1-133889801.html",
+   "price": 1496.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "id": "089366c07fc1ec4e",
+   "store": "jumia",
+   "title": "Arion فرن ميكروويف أريون، تحكم ميكانيكي، سعة 25 لتر، قدرة 1320 واط، AR-MWM-25B، أسود",
+   "url": "https://www.jumia.com.eg/ar/arion-microwave-oven-mechanical-control-25-l1320-w-ar-mwm-25b-black-135126051.html",
+   "price": 4999.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "id": "7301069c8ad58a4f",
+   "store": "jumia",
+   "title": "Arion مكواة بخار سيراميك من أريون، 2400 واط، AR-619",
+   "url": "https://www.jumia.com.eg/ar/arion-ceramic-steam-iron-2400w-ar-619-133633377.html",
+   "price": 1234.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "id": "6e34f572657e2ea5",
+   "store": "jumia",
+   "title": "Arion خلاط يدوي 1X1 - 900 واط، موديل AR- 1-IN-1",
+   "url": "https://www.jumia.com.eg/ar/arion-hand-blender-1x1-900w-model-ar-1-in-1-133890015.html",
+   "price": 1306.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "id": "0d2c29568060eebe",
+   "store": "jumia",
+   "title": "Arion قلاية هوائية 1900 واط – 10 لتر، AR-9500AFDW",
+   "url": "https://www.jumia.com.eg/ar/arion-digital-air-fryer-xl-10l-1900w-high-power-multi-function-model-ar-9500afdw-133633379.html",
+   "price": 5449.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "id": "197b0ba6778f7f51",
+   "store": "jumia",
+   "title": "Arion عجانة أريون برو 1500 وات – وعاء ستانلس 5 لتر – Planetary Mixing – أحمر/فضي",
+   "url": "https://www.jumia.com.eg/ar/arion-pro-stand-mixer-1500w-5l-stainless-steel-bowl-planetary-mixing-redsilver-134260002.html",
+   "price": 4349.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "id": "685a7e6e8d62b977",
+   "store": "jumia",
+   "title": "Arion فرن ميكروويف أريون مع شواية، تحكم رقمي، سعة 25 لتر، قدرة 1320 واط، AR-MWD-25 S، أسود",
+   "url": "https://www.jumia.com.eg/ar/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html",
+   "price": 5999.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "id": "669ef88110bdd816",
+   "store": "jumia",
+   "title": "Arion فرن كهربائي مزدوج الزجاج 50 لتر، AR-5200 PDG - 2000 واط",
+   "url": "https://www.jumia.com.eg/ar/arion-electric-double-glass-oven-50l-ar-5200-pdg-2000-w-133632644.html",
+   "price": 4999.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "id": "345e8857e514aec1",
+   "store": "jumia",
+   "title": "Arion مروحة حديد فانتوم عمودية من اريون، 18 بوصة FS-1810، اسود، عدد المنافذ: 5",
+   "url": "https://www.jumia.com.eg/ar/arion-arion.-phantom-stand-fan-18-inch-fs-1810-black-45-wat-134793454.html",
+   "price": 1450.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:08:10Z"
+  }
+ ],
+ "stores": [
+  {
+   "store": "amazon",
+   "name": "أمازون مصر",
+   "ok": false,
+   "http": 503,
+   "items": 0,
+   "note": "اتفتحت 3385 بايت لكن مفيش منتجات مستخرجة",
+   "checked_at": "2026-12-30T07:06:26Z",
+   "started_at": "2026-12-30T07:06:22Z"
+  },
+  {
+   "store": "noon",
+   "name": "نون",
+   "ok": false,
+   "http": 0,
+   "items": 0,
+   "note": "اتفتحت 42 بايت لكن مفيش منتجات مستخرجة",
+   "checked_at": "2026-12-30T07:07:59Z",
+   "started_at": "2026-12-30T07:06:26Z"
+  },
+  {
+   "store": "jumia",
+   "name": "جوميا",
+   "ok": true,
+   "http": 200,
+   "items": 12,
+   "note": "",
+   "checked_at": "2026-12-30T07:08:10Z",
+   "started_at": "2026-12-30T07:07:59Z"
+  },
+  {
+   "store": "carrefour",
+   "name": "كارفور مصر",
+   "ok": false,
+   "http": 403,
+   "items": 0,
+   "note": "اتفتحت 427 بايت لكن مفيش منتجات مستخرجة",
+   "checked_at": "2026-12-30T07:08:13Z",
+   "started_at": "2026-12-30T07:08:10Z"
+  },
+  {
+   "store": "raya",
+   "name": "راية شوب",
+   "ok": false,
+   "http": 200,
+   "items": 0,
+   "note": "GraphQL رجع 200 بدون منتجات",
+   "checked_at": "2026-12-30T07:08:14Z",
+   "started_at": "2026-12-30T07:08:13Z"
+  }
+ ],
+ "stores_ok": 1,
+ "stores_total": 5
+}
