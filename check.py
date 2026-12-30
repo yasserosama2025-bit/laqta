@@ -52,7 +52,7 @@ def now():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def fetch(url, data=None, headers=None, ua=None, tries=2):
+def fetch(url, data=None, headers=None, ua=None, tries=3):
     """GET/POST مع إعادة محاولة واحدة. بيرجع (status, text)."""
     hdrs = {
         "User-Agent": ua or UA_BOT,
@@ -79,8 +79,8 @@ def fetch(url, data=None, headers=None, ua=None, tries=2):
             last = (e.code, body)
         except Exception as e:  # noqa: BLE001
             last = (0, "%s: %s" % (type(e).__name__, e))
-        if attempt == 0:
-            time.sleep(3)
+        if attempt < tries - 1:
+            time.sleep(5)
     return last
 
 
@@ -272,7 +272,8 @@ def check_store(s):
         items = parse_raya(status, text) if status == 200 else []
         note = "" if items else "GraphQL رجع %s: %s" % (status, text[:160])
     else:
-        status, text = fetch(s["url"], ua=ua_main)
+        status, text = fetch(s["url"], ua=ua_main,
+                             tries=4 if sid == "amazon" else 3)
         if status != 200:
             # بعض المتاجر بتبلوك يوزر-إيجنت وبتسمح بواحد تاني
             st2, text2 = fetch(s["url"], ua=ua_alt)
