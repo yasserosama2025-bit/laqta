@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-30T08:54:58Z",
+ "updated_at": "2026-12-30T15:02:39Z",
  "schema": 1,
  "products": [
+  {
+   "id": "cadf332d8cae0901",
+   "store": "amazon",
+   "title": "ماكينة تحضير اسبريسو سولو ام شبه أوتوماتيكية من اوكا، أسود كوبر، OK0032-04",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A3%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9-OK0032-04/dp/B0DSJS79Q2",
+   "price": 11940.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:30Z",
+   "old_price": null
+  },
+  {
+   "id": "81f538e3126dd908",
+   "store": "amazon",
+   "title": "ماكينة تحضير إسبريسو سولو ام شبه أوتوماتيكية من اوكا، أسود كروم، OK0032-05",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D8%A5%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A3%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9-OK0032-05/dp/B0DSJR2TXW",
+   "price": 12090.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:30Z",
+   "old_price": null
+  },
   {
    "id": "d41245abd8359c69",
    "store": "amazon",
@@ -11,7 +35,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": null
   },
   {
@@ -23,7 +47,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": null
   },
   {
@@ -35,7 +59,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": null
   },
   {
@@ -47,7 +71,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": null
   },
   {
@@ -59,7 +83,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": null
   },
   {
@@ -71,7 +95,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": null
   },
   {
@@ -79,11 +103,11 @@
    "store": "amazon",
    "title": "ماكينة تحضير القهوة التركية مينيو OK0050-04 بلوحة تحكم رقمية مع خاصية الإيقاف التلقائي وبسعة 5 أكواب وقدرة كهربائية من 360 إلى 420 وات من ارزوم اوكا، أسود ونحاس",
    "url": "https://www.amazon.eg/%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-OK0050-04-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%8A-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D8%B1%D8%B2%D9%88%D9%85/dp/B0GTLCZWVQ",
-   "price": 3065.0,
+   "price": 3049.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": null
   },
   {
@@ -95,7 +119,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": null
   },
   {
@@ -107,7 +131,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": null
   },
   {
@@ -119,80 +143,8 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": null
-  },
-  {
-   "id": "c30d4eaab1c4df31",
-   "store": "amazon",
-   "title": "ماكينة صنع القهوة ديكا ستايل موديل EC 685.M من ديلونجي",
-   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D8%B3%D8%AA%D8%A7%D9%8A%D9%84-%D9%85%D9%88%D8%AF%D9%8A%D9%84-%D8%AF%D9%8A%D9%84%D9%88%D9%86%D8%AC%D9%8A/dp/B0915K949D",
-   "price": 8399.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
-   "old_price": null
-  },
-  {
-   "id": "8b491a24f43e8240",
-   "store": "amazon",
-   "title": "ارزوم اوكا ماكينة تحضير الاسبريسو شبه الاوتوماتيكية OK0034 - (مع فوهة بخار) اسود - نحاسي",
-   "url": "https://www.amazon.eg/%D8%A7%D8%B1%D8%B2%D9%88%D9%85-%D8%A7%D9%88%D9%83%D8%A7-%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A7%D9%84%D8%A7%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9/dp/B0DSJQYY8H",
-   "price": 10680.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
-   "old_price": null
-  },
-  {
-   "id": "d6b8946e898f9fda",
-   "store": "noon",
-   "title": "سخان مياه كهربائي ريلاكس، سعة 50 لتراً EWH RELAX 50L متعدد الألوان",
-   "url": "https://www.noon.com/egypt-ar/electric-water-heater-relax-50-liter-ewh-relax-50l-multicolour/N46494504A/p/",
-   "price": 3299.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
-   "old_price": 3799.0
-  },
-  {
-   "id": "397a0cf38080b5a6",
-   "store": "noon",
-   "title": "سخان ماء كهربائي ديجتال هيروبلس من اوليمبيك الكتريك، مطلي بطلاء المينا، سعة 50 لتر",
-   "url": "https://www.noon.com/egypt-ar/olympic-electric-heroplus-digital-electric-water-heater-enamel-coated-50-liter-capacity/ZE8B66A8B846394AC1B0CZ/p/",
-   "price": 4800.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
-   "old_price": 5500.0
-  },
-  {
-   "id": "335da9cd290bbd1a",
-   "store": "noon",
-   "title": "ماكينة صنع القهوة أرزوم أوكا ريتش سبين برو - نحاسي OK002",
-   "url": "https://www.noon.com/egypt-ar/arzum-okka-rich-spin-pro-coffee-machine-copper-700-w-5-oz-700-w-ok0026-bakir-copper/N70098269V/p/",
-   "price": 6559.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
-   "old_price": 7500.0
-  },
-  {
-   "id": "7848a5982a38eab6",
-   "store": "noon",
-   "title": "Dishwasher, (Freestanding, 13 place settings, Full-size), Silver, DVN05322ST DVN05322ST Silver",
-   "url": "https://www.noon.com/egypt-ar/dishwasher-freestanding-13-place-settings-full-size-silver-dvn05322st-dvn05322st-silver/N70142851V/p/",
-   "price": 15855.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
-   "old_price": 17999.0
   },
   {
    "id": "5ae6a42b2f518745",
@@ -203,7 +155,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": 3400.0
   },
   {
@@ -215,7 +167,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": 1700.0
   },
   {
@@ -227,7 +179,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": 200.0
   },
   {
@@ -239,7 +191,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": 3899.0
   },
   {
@@ -251,7 +203,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": 3899.0
   },
   {
@@ -263,7 +215,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": 10999.0
   },
   {
@@ -275,7 +227,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": 4999.0
   },
   {
@@ -287,32 +239,56 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:48Z",
+   "checked_at": "2026-12-30T15:02:30Z",
    "old_price": 1100.0
   },
   {
-   "id": "c89fff1f29409d35",
-   "store": "jumia",
-   "title": "Khorshed طاولة خورشد القابلة للطي",
-   "url": "https://www.jumia.com.eg/ar/khorshed-foldable-table-56654904.html",
-   "price": 316.0,
+   "id": "83aea65c5bab33f2",
+   "store": "noon",
+   "title": "سخان مياه كهربائي ريلاكس سعة 30 لتراً EWH RELAX 30L أبيض",
+   "url": "https://www.noon.com/egypt-ar/electric-water-heater-relax-30-liter-ewh-relax-30l-white/N46494496A/p/",
+   "price": 2999.95,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
-   "old_price": 666.0
+   "checked_at": "2026-12-30T15:02:30Z",
+   "old_price": 3299.0
   },
   {
-   "id": "5842a95551bb0e02",
-   "store": "jumia",
-   "title": "كرسي مدير طبي شبكي من كيا مع مسند رأس",
-   "url": "https://www.jumia.com.eg/ar/generic-kia-medical-mesh-directors-chair-with-headrest-78547801.html",
-   "price": 2190.0,
+   "id": "d14c5fa0fdc36c2a",
+   "store": "noon",
+   "title": "Twin Tub Top Load Washing Machine 12 kg with Air Dry VH-Q130MEG White",
+   "url": "https://www.noon.com/egypt-ar/twin-tub-top-load-washing-machine-12-kg-with-air-dry-vh-q130meg-white/N70390903V/p/",
+   "price": 9914.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
-   "old_price": 4100.0
+   "checked_at": "2026-12-30T15:02:30Z",
+   "old_price": 10790.0
+  },
+  {
+   "id": "95adf7d1f2497017",
+   "store": "noon",
+   "title": "موزع مياه عذبة بصنبورين - فضي FW-17VFD2",
+   "url": "https://www.noon.com/egypt-ar/fresh-water-dispenser-2-faucets-multicolor-fw-17vfd2/ZD6DEB1CFF18B0F9F7005Z/p/",
+   "price": 4999.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:30Z",
+   "old_price": 5431.0
+  },
+  {
+   "id": "ebea0076c6926732",
+   "store": "noon",
+   "title": "صاعق ناموس وحشرات المشكاة 56 سم - لمبة ليد UV - موديل 203",
+   "url": "https://www.noon.com/egypt-ar/noor-almushkat-mosquito-and-insect-killer-56-cm-uv-led-bulb-model-203/Z087D901DD11B49270072Z/p/",
+   "price": 1400.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:30Z",
+   "old_price": 1500.0
   },
   {
    "id": "acbe08e0866311de",
@@ -323,7 +299,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
+   "checked_at": "2026-12-30T15:02:37Z",
    "old_price": 1680.0
   },
   {
@@ -335,7 +311,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
+   "checked_at": "2026-12-30T15:02:37Z",
    "old_price": 1150.0
   },
   {
@@ -347,7 +323,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
+   "checked_at": "2026-12-30T15:02:37Z",
    "old_price": 8500.0
   },
   {
@@ -359,7 +335,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
+   "checked_at": "2026-12-30T15:02:37Z",
    "old_price": 3200.0
   },
   {
@@ -371,7 +347,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
+   "checked_at": "2026-12-30T15:02:37Z",
    "old_price": 1100.0
   },
   {
@@ -383,7 +359,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
+   "checked_at": "2026-12-30T15:02:37Z",
    "old_price": 1500.0
   },
   {
@@ -395,7 +371,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
+   "checked_at": "2026-12-30T15:02:37Z",
    "old_price": 120.0
   },
   {
@@ -407,7 +383,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
+   "checked_at": "2026-12-30T15:02:37Z",
    "old_price": 1600.0
   },
   {
@@ -419,7 +395,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
+   "checked_at": "2026-12-30T15:02:37Z",
    "old_price": 296.5
   },
   {
@@ -431,8 +407,128 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:56Z",
+   "checked_at": "2026-12-30T15:02:37Z",
    "old_price": 89.5
+  },
+  {
+   "id": "06df3d520e351b56",
+   "store": "jumia",
+   "title": "Line Sleep Line Slip Carpet Protector 200 * 300 cm",
+   "url": "https://www.jumia.com.eg/ar/line-sleep-line-slip-carpet-protector-200-300-cm-134381303.html",
+   "price": 899.1,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:37Z",
+   "old_price": 1399.0
+  },
+  {
+   "id": "547f7fc22a38fec9",
+   "store": "jumia",
+   "title": "منظم متعدد الاستخدامات 3 أدوار – أناقة وعملية لتنظيم مستلزماتك",
+   "url": "https://www.jumia.com.eg/ar/generic-3-tier-multi-purpose-organizer-stylish-and-practical-for-organizing-your-essentials-134660301.html",
+   "price": 196.65,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:37Z",
+   "old_price": 300.0
+  },
+  {
+   "id": "30231acef35d57cb",
+   "store": "carrefour",
+   "title": "حفاضات مولفيكس - مقاس 4 ماكسي 7-18 كجم - 80 حفاضة",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/baby-diapers/molfix-3d-maxi-mega-pack-80-d/p/501163",
+   "price": 474.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:38Z",
+   "old_price": 702.99
+  },
+  {
+   "id": "ca01bfc753297f57",
+   "store": "carrefour",
+   "title": "مود بالي شاور جل - 750 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/shower-gel-beauty/mood-bali-shower-gel-750ml/p/582880",
+   "price": 89.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:38Z",
+   "old_price": 129.99
+  },
+  {
+   "id": "9d1eae621d024ed8",
+   "store": "carrefour",
+   "title": "مود هاواي شاور جل - 750 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/shower-gel-beauty/mood-hawaii-shower-gel-750ml/p/582882",
+   "price": 89.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:38Z",
+   "old_price": 129.99
+  },
+  {
+   "id": "ef90391044d4c7e4",
+   "store": "carrefour",
+   "title": "مود سانتوريني شاور جل - 750 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/shower-gel-beauty/mood-santorini-shower-gel-750ml/p/582883",
+   "price": 89.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:38Z",
+   "old_price": 129.99
+  },
+  {
+   "id": "39522b07e074ff7f",
+   "store": "carrefour",
+   "title": "برجر دجاج الوطنيه بالبقسماط - 450 جرام",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/chicken-burger/al-watania-rusk-chicken-burger-450g/p/457043",
+   "price": 85.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:38Z",
+   "old_price": 122.99
+  },
+  {
+   "id": "0cc7ee37b81f8fc3",
+   "store": "carrefour",
+   "title": "حليب مبخر بونو - 170 جم",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/baking-and-cooking-creams/buno-cream-tin-150g/p/675679",
+   "price": 34.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:38Z",
+   "old_price": 49.99
+  },
+  {
+   "id": "d08433987d04856e",
+   "store": "carrefour",
+   "title": "حفاضات مولفيكس بانتس اكسترا لارج - مقاس 6 - 60 قطعة",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/baby-pants/molfix-ch-pants-e-large-60/p/661890",
+   "price": 474.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:38Z",
+   "old_price": 670.99
+  },
+  {
+   "id": "fd721f0700b3374f",
+   "store": "carrefour",
+   "title": "مسحوق غسيل اريال اوتوماتيك بلمسة داوني - 10 كجم",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/automatic-powder-detergent/ariel-automatictouch-of-downy10k/p/691468",
+   "price": 629.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:38Z",
+   "old_price": 853.5
   },
   {
    "id": "53028bda4680b52f",
@@ -443,7 +539,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
+   "checked_at": "2026-12-30T15:02:38Z",
    "old_price": 599.99
   },
   {
@@ -455,7 +551,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
+   "checked_at": "2026-12-30T15:02:38Z",
    "old_price": 213.5
   },
   {
@@ -467,7 +563,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
+   "checked_at": "2026-12-30T15:02:38Z",
    "old_price": 249.99
   },
   {
@@ -479,251 +575,296 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
+   "checked_at": "2026-12-30T15:02:38Z",
    "old_price": 249.99
   },
   {
-   "id": "ed8115c6f25e1aad",
-   "store": "carrefour",
-   "title": "سبلاش الجسم مود ورم فانيليا - 220 مل",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/body-splash/mood-warm-vanilla-body-splash-220ml/p/647907",
-   "price": 199.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
-   "old_price": 353.5
-  },
-  {
-   "id": "175ccaab1c4a9821",
-   "store": "carrefour",
-   "title": "فوط صحية مولبد طويلة اكسترا هايجين - 18 قطعة - عبوة من 3 قطع",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/woman-pads/molped-e-hygiene-l-14-2-3-bundle/p/666203",
-   "price": 119.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
-   "old_price": 193.5
-  },
-  {
-   "id": "8f6457d779278d1a",
-   "store": "carrefour",
-   "title": "فوط صحية مولبد اكس لارج اكسترا حماية مضادة للبكتيريا - 16 قطعة - عبوة من 3 قطع",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/woman-pads/molped-e-hygiene-xl-12-2-3-bundle/p/666204",
-   "price": 119.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
-   "old_price": 193.5
-  },
-  {
-   "id": "c309be5f81e9fda8",
-   "store": "carrefour",
-   "title": "فوط صحية طويلة جدا وناعمة مولبد دريم سوفتنس - 16 فوطة - عبوة من 3 قطع",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/woman-pads/molped-soft-xl-12-2x3/p/678218",
-   "price": 119.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
-   "old_price": 193.5
-  },
-  {
-   "id": "c133ec66474eb2c0",
-   "store": "carrefour",
-   "title": "مولفيكس حفاضات اطفال - عبوة ميجا - جونيور مقاس 5 - 70 حفاضة",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/baby-diapers/molfix-s5-diaper-junior-70-mega/p/617382",
-   "price": 474.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
-   "old_price": 757.99
-  },
-  {
-   "id": "22d8e723b336b2e5",
-   "store": "carrefour",
-   "title": "حفاضات مولفيكس بانتس ماكسى - مقاس 4 - 76 قطعة",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/baby-pants/molfix-ch-pants-maxi-76/p/661888",
-   "price": 474.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
-   "old_price": 744.5
-  },
-  {
-   "id": "de9be639d5d468ca",
-   "store": "carrefour",
-   "title": "فوط صحية يومية معطرة فريش دايز برائحة تدوم طويلاً - 72 فوطة",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/daily-pads/freshdays-long-scn-sngl-72x6/p/678229",
-   "price": 159.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
-   "old_price": 249.99
-  },
-  {
-   "id": "83c9d7c6274360b7",
-   "store": "carrefour",
-   "title": "فوط صحية يومية فريش دايز - ٧٢ قطعة",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/daily-pads/fresh-days-normal-single72p/p/688641",
-   "price": 159.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:57Z",
-   "old_price": 249.99
-  },
-  {
-   "id": "720096daf468e395",
+   "id": "55f1940310ef4263",
    "store": "raya",
-   "title": "Ecolink LED Spot Bulb, 50 Watt - Warm Light",
-   "url": "https://www.rayashop.com/ar/ecolink-led-spot-bulb-50-watt-warm-light-929003038662-gila",
-   "price": 64.0,
+   "title": "Full HD 1080P HDMI to HDMI Cable, 1.5 Meter - Blue",
+   "url": "https://www.rayashop.com/ar/full-hd-1080p-hdmi-to-hdmi-cable-15-meter-blue1332",
+   "price": 99.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 264.0
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 130.0
   },
   {
-   "id": "5b546b4df9453b01",
+   "id": "7d2e3e29bfe3d385",
    "store": "raya",
-   "title": "Ecolink LED Spot Bulb, 50 Watt - White Light",
-   "url": "https://www.rayashop.com/ar/ecolink-led-spot-bulb-50-watt-white-light-929003038762-gila",
-   "price": 64.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 264.0
-  },
-  {
-   "id": "d96cc907614dbb5b",
-   "store": "raya",
-   "title": "WADFOW USB-A to USB-C Charging Cable, 1 Meter, Black - WUB1501",
-   "url": "https://www.rayashop.com/ar/wadfow-usb-a-to-usb-c-charging-cable-1-meter-black-wub1501-1",
-   "price": 65.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 268.0
-  },
-  {
-   "id": "7737809dbef1b65e",
-   "store": "raya",
-   "title": "WADFOW AAA Battery, 4 Pieces, 1.5 V - WJX1K07",
-   "url": "https://www.rayashop.com/ar/wadfow-aaa-battery-4-pieces-15-v-wjx1k07-6976057339223-fishawmosmar",
-   "price": 69.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 273.0
-  },
-  {
-   "id": "0f43f7707a3d2516",
-   "store": "raya",
-   "title": "UNISTAR LED Bulb Lamp, White Light, 5 Watt, G45 - White",
-   "url": "https://www.rayashop.com/ar/unistar-led-bulb-lamp-white-light-5-watt-g45-white-15",
-   "price": 69.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 272.0
-  },
-  {
-   "id": "bd5613576e78a41e",
-   "store": "raya",
-   "title": "Konnice Elctric Single Deviateur Switch, White - K-102",
-   "url": "https://www.rayashop.com/ar/konnice-elctric-single-deviateur-switch-white-k-102-101374-fishawmosmar",
-   "price": 69.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 272.0
-  },
-  {
-   "id": "9f889cfb62450b35",
-   "store": "raya",
-   "title": "Konnice Electric Single Doorbell Switch, White - K-108",
-   "url": "https://www.rayashop.com/ar/konnice-electric-single-doorbell-switch-white-k-108-101373-fishawmosmar",
-   "price": 74.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 278.0
-  },
-  {
-   "id": "d77c4181eada9190",
-   "store": "raya",
-   "title": "Energizer HighTech Glass Screen Protector For Samsung Galaxy S8, Transparet - ENHTTGCUS8CF",
-   "url": "https://www.rayashop.com/ar/energizer-hightech-glass-screen-protector-for-samsung-galaxy-s8-transparet-enhttgcus8cf-1-blue-10074",
-   "price": 76.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 280.0
-  },
-  {
-   "id": "e7de8e32f0d4ade1",
-   "store": "raya",
-   "title": "Brown Hills Medium Roast Plain Turkish Coffee - 100 g",
-   "url": "https://www.rayashop.com/ar/brown-hills-medium-roast-plain-turkish-coffee-100-g-tc334-fengany",
-   "price": 77.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 281.0
-  },
-  {
-   "id": "714c8e0bb1bb4baf",
-   "store": "raya",
-   "title": "Brown Hills Light Roast Plain Turkish Coffee - 100 g",
-   "url": "https://www.rayashop.com/ar/brown-hills-light-roast-plain-turkish-coffee-100-g-tc330-fengany",
-   "price": 77.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 281.0
-  },
-  {
-   "id": "4e920091f581a0aa",
-   "store": "raya",
-   "title": "UNISTAR LED Bulb Lamp, White Light, 9 Watt, A60 - White",
-   "url": "https://www.rayashop.com/ar/unistar-led-bulb-lamp-white-light-9-watt-a60-white-21",
+   "title": "Derma Skin Roller 540 needles , 0.5mm , Titanium Alloy - Black/Purple",
+   "url": "https://www.rayashop.com/ar/derma-skin-roller-540-needles-0-5mm-titanium-alloy-black-purple",
    "price": 80.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 284.0
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 105.0
   },
   {
-   "id": "3642fc784338bdcc",
+   "id": "dce12df95b957e16",
    "store": "raya",
-   "title": "Konnice Electric Wide Doorbell Switch, White - K-308",
-   "url": "https://www.rayashop.com/ar/konnice-electric-wide-doorbell-switch-white-k-308-101375-fishawmosmar",
+   "title": "Derma Skin Roller 540 needles , 1mm , Titanium Alloy - Black/Purple",
+   "url": "https://www.rayashop.com/ar/derma-skin-roller-540-needles-1mm-titanium-alloy-black-purple",
    "price": 80.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:54:58Z",
-   "old_price": 284.0
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 105.0
+  },
+  {
+   "id": "2f5767c4050ab7ad",
+   "store": "raya",
+   "title": "Konnice K.Tab Piano Satellite Socket - Black",
+   "url": "https://www.rayashop.com/ar/konnice-ktab-piano-satellite-socket-black-6",
+   "price": 46.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 60.0
+  },
+  {
+   "id": "e8aebeb0845a848e",
+   "store": "raya",
+   "title": "Konnice K.Tab Piano Frames, Black - KTB-3",
+   "url": "https://www.rayashop.com/ar/konnice-ktab-piano-frames-black-ktb-3-3",
+   "price": 98.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 125.0
+  },
+  {
+   "id": "ab2f672c98e46064",
+   "store": "raya",
+   "title": "Fortec Star Remote Control For Fortec Star Receivers, Black - FOR081",
+   "url": "https://www.rayashop.com/ar/fortec-star-remote-control-for-fortec-star-receivers-black-for081-10561",
+   "price": 91.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 112.0
+  },
+  {
+   "id": "0590c8dfa29a7cd4",
+   "store": "raya",
+   "title": "Remote Control For Astra 7000T1 HD Reciever, Black",
+   "url": "https://www.rayashop.com/ar/remote-control-for-astra-7000t1-hd-reciever-black",
+   "price": 91.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 112.0
+  },
+  {
+   "id": "5387b5afff4ac5c2",
+   "store": "raya",
+   "title": "Armor Nano Screen Protector, Samsung Galaxy A52 - Transparent",
+   "url": "https://www.rayashop.com/ar/armor-nano-screen-protector-samsung-galaxy-a52-transparent-58582",
+   "price": 96.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 117.0
+  },
+  {
+   "id": "d7b1b9a16bfe2d57",
+   "store": "raya",
+   "title": "Remote Control For Prifix 8000 H1 HD Receiver - Black",
+   "url": "https://www.rayashop.com/ar/remote-control-for-prifix-8000-h1-hd-receiver-black",
+   "price": 83.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 101.0
+  },
+  {
+   "id": "e0210fb02bad6d78",
+   "store": "raya",
+   "title": "Remote Control For Prifix 7400 HD Receiver - Black",
+   "url": "https://www.rayashop.com/ar/remote-control-for-prifix-7400-hd-receiver-black",
+   "price": 83.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 101.0
+  },
+  {
+   "id": "11959be1521c2639",
+   "store": "raya",
+   "title": "Remote Control For Reciever Qmax H2, Black",
+   "url": "https://www.rayashop.com/ar/remote-control-for-reciever-qmax-h2-black",
+   "price": 81.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 98.0
+  },
+  {
+   "id": "2ea78062eacb5c5f",
+   "store": "raya",
+   "title": "Remote Control For Rony Star Reciever, Black",
+   "url": "https://www.rayashop.com/ar/remote-control-for-rony-star-reciever-black",
+   "price": 81.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:39Z",
+   "old_price": 98.0
   }
  ],
- "drops": [],
+ "drops": [
+  {
+   "id": "4168c263969ed0d7",
+   "store": "jumia",
+   "title": "Snooze سنوز لحاف شتوي فلافي وجهين 220 * 235 سم - فرو بابلز وميكروفايبر - ماربل بيج/بيج",
+   "url": "https://www.jumia.com.eg/ar/snooze-fluffy-double-face-winter-quilt-220-x-235-cm-bubble-fur-microfiber-marble-beigebeige-135187938.html",
+   "price": 2399.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:37Z",
+   "old_price": 2900.0,
+   "prev_price": 2900.0,
+   "prev_seen_at": "2026-12-30T08:54:56Z"
+  },
+  {
+   "id": "47511151a87334ba",
+   "store": "jumia",
+   "title": "Aldora مرتبة ألدورا جولدي - سوست متصلة - ارتفاع 24 سم - ضمان ١٠ سنوات",
+   "url": "https://www.jumia.com.eg/ar/aldora-aldora-goldy-mattress-connected-spring-height-24-cm-10-years-warranty-134342832.html",
+   "price": 3570.11,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:37Z",
+   "old_price": 4175.0,
+   "prev_price": 4175.0,
+   "prev_seen_at": "2026-12-30T08:54:56Z"
+  },
+  {
+   "id": "45b7a210b5f8732a",
+   "store": "jumia",
+   "title": "Snooze كوفر مخدة ساتان بأستيك – تيل",
+   "url": "https://www.jumia.com.eg/ar/snooze-satin-pillowcase-cover-with-elastic-teal-135271977.html",
+   "price": 149.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:37Z",
+   "old_price": 170.0,
+   "prev_price": 170.0,
+   "prev_seen_at": "2026-12-30T08:54:56Z"
+  },
+  {
+   "id": "9e03f250c105357d",
+   "store": "jumia",
+   "title": "Aldora مرتبة سولو - سوست متصلة - ارتفاع 29 سم - ضمان ٧ سنوات",
+   "url": "https://www.jumia.com.eg/ar/aldora-solo-mattress-connected-spring-height-29-cm-7-years-warranty-134342833.html",
+   "price": 3944.83,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:37Z",
+   "old_price": 4165.0,
+   "prev_price": 4165.0,
+   "prev_seen_at": "2026-12-30T08:54:56Z"
+  },
+  {
+   "id": "85866d5321b8bf98",
+   "store": "jumia",
+   "title": "Aldora مرتبة رومبا - سوست متصلة - ارتفاع 25 سم - ضمان ٧ سنوات",
+   "url": "https://www.jumia.com.eg/ar/aldora-romba-mattress-connected-spring-height-25-cm-7-years-warranty-134342838.html",
+   "price": 3131.03,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:37Z",
+   "old_price": 3280.0,
+   "prev_price": 3280.0,
+   "prev_seen_at": "2026-12-30T08:54:56Z"
+  },
+  {
+   "id": "7f1b848ac301f9bf",
+   "store": "jumia",
+   "title": "Aldora مرتبة سامبا - سوست متصلة - ارتفاع 23 سم - ضمان 7 سنوات",
+   "url": "https://www.jumia.com.eg/ar/aldora-samba-mattress-connected-springs-height-23-cm-7-year-warranty-134342830.html",
+   "price": 2855.17,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:37Z",
+   "old_price": 2980.0,
+   "prev_price": 2980.0,
+   "prev_seen_at": "2026-12-30T08:54:56Z"
+  },
+  {
+   "id": "90d13686e1a5aba7",
+   "store": "amazon",
+   "title": "ماكينة تحضير القهوة التركية مينيو OK0050-04 بلوحة تحكم رقمية مع خاصية الإيقاف التلقائي وبسعة 5 أكواب وقدرة كهربائية من 360 إلى 420 وات من ارزوم اوكا، أسود ونحاس",
+   "url": "https://www.amazon.eg/%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-OK0050-04-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%8A-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D8%B1%D8%B2%D9%88%D9%85/dp/B0GTLCZWVQ",
+   "price": 3049.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:30Z",
+   "old_price": null,
+   "prev_price": 3065.0,
+   "prev_seen_at": "2026-12-30T08:54:48Z"
+  },
+  {
+   "id": "b11495221de5f44c",
+   "store": "jumia",
+   "title": "Zanussi سخان مياه كهربائي زانوسي ZYE05031WN - تيرمو بلس - سعة 50 لترًا، قدرة 1500 واط",
+   "url": "https://www.jumia.com.eg/ar/zanussi-zye05031wn-electric-termo-plus-water-heater-50-liter-power-1500-w-44388557.html",
+   "price": 3944.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:37Z",
+   "old_price": 4319.0,
+   "prev_price": 3949.0,
+   "prev_seen_at": "2026-12-30T08:54:56Z"
+  },
+  {
+   "id": "f167fead52d9b302",
+   "store": "jumia",
+   "title": "Unionaire ديب فريزر افقي يونيون اير UC-200VVA-DH بسعة 145 لتر - ديفروست - شاشة ديجيتال - فضي",
+   "url": "https://www.jumia.com.eg/ar/unionaire-chest-freezer-145-liters-defrost-digital-display-silver-uc-200vva-dh-133587091.html",
+   "price": 8694.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:37Z",
+   "old_price": 9466.0,
+   "prev_price": 8699.0,
+   "prev_seen_at": "2026-12-30T08:54:56Z"
+  },
+  {
+   "id": "429b90061732f65e",
+   "store": "jumia",
+   "title": "Fresh مجمد أفقي فريش 500010471 - FDF-330 - سعة 255 لترًا - فضي",
+   "url": "https://www.jumia.com.eg/ar/fresh-500010471-chest-freezer-fdf-330-255-liters-silver-130010144.html",
+   "price": 12394.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T15:02:37Z",
+   "old_price": 13499.0,
+   "prev_price": 12399.0,
+   "prev_seen_at": "2026-12-30T08:54:56Z"
+  }
+ ],
  "stores": [
   {
    "store": "amazon",
@@ -732,8 +873,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:54:48Z",
-   "started_at": "2026-12-30T08:54:47Z"
+   "checked_at": "2026-12-30T15:02:30Z",
+   "started_at": "2026-12-30T15:02:24Z"
   },
   {
    "store": "noon",
@@ -742,8 +883,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:54:48Z",
-   "started_at": "2026-12-30T08:54:48Z"
+   "checked_at": "2026-12-30T15:02:30Z",
+   "started_at": "2026-12-30T15:02:30Z"
   },
   {
    "store": "jumia",
@@ -752,8 +893,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:54:56Z",
-   "started_at": "2026-12-30T08:54:48Z"
+   "checked_at": "2026-12-30T15:02:37Z",
+   "started_at": "2026-12-30T15:02:30Z"
   },
   {
    "store": "carrefour",
@@ -762,8 +903,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:54:57Z",
-   "started_at": "2026-12-30T08:54:56Z"
+   "checked_at": "2026-12-30T15:02:38Z",
+   "started_at": "2026-12-30T15:02:37Z"
   },
   {
    "store": "raya",
@@ -772,8 +913,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:54:58Z",
-   "started_at": "2026-12-30T08:54:57Z"
+   "checked_at": "2026-12-30T15:02:39Z",
+   "started_at": "2026-12-30T15:02:38Z"
   }
  ],
  "stores_ok": 5,

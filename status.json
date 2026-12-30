@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T08:54:58Z",
+ "updated_at": "2026-12-30T15:02:39Z",
  "schema": 1,
  "stores": [
   {
@@ -9,8 +9,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:54:48Z",
-   "started_at": "2026-12-30T08:54:47Z"
+   "checked_at": "2026-12-30T15:02:30Z",
+   "started_at": "2026-12-30T15:02:24Z"
   },
   {
    "store": "noon",
@@ -19,8 +19,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:54:48Z",
-   "started_at": "2026-12-30T08:54:48Z"
+   "checked_at": "2026-12-30T15:02:30Z",
+   "started_at": "2026-12-30T15:02:30Z"
   },
   {
    "store": "jumia",
@@ -29,8 +29,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:54:56Z",
-   "started_at": "2026-12-30T08:54:48Z"
+   "checked_at": "2026-12-30T15:02:37Z",
+   "started_at": "2026-12-30T15:02:30Z"
   },
   {
    "store": "carrefour",
@@ -39,8 +39,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:54:57Z",
-   "started_at": "2026-12-30T08:54:56Z"
+   "checked_at": "2026-12-30T15:02:38Z",
+   "started_at": "2026-12-30T15:02:37Z"
   },
   {
    "store": "raya",
@@ -49,8 +49,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:54:58Z",
-   "started_at": "2026-12-30T08:54:57Z"
+   "checked_at": "2026-12-30T15:02:39Z",
+   "started_at": "2026-12-30T15:02:38Z"
   }
  ]
 }
