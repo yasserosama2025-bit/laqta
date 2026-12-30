@@ -358,6 +358,10 @@ def check_store(s):
             items = parse_noon(text)
         elif s["kind"] == "carrefour":
             items = parse_carrefour(text)
+        elif s["kind"] == "generic":
+            items = parse_generic(text, sid, s["link_re"], s.get("site", ""))
+        else:
+            items = []
         if not items and s.get("alt_url"):
             st2, t2 = fetch(s["alt_url"], ua=ua_main, headers=hdrs,
                             tries=4 if sid == "amazon" else 3)
@@ -366,8 +370,6 @@ def check_store(s):
                         else parse_generic(t2, sid, s.get("link_re", ""), s.get("site", "")))
                 if more:
                     items, status, text = more, st2, t2
-        else:
-            items = parse_generic(text, sid, s["link_re"], s.get("site", ""))
 
     total = len(items)
     items = select(items, PER_STORE_CAP)
