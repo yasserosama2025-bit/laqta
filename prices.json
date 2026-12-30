@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T08:52:57Z",
+ "updated_at": "2026-12-30T08:54:58Z",
  "schema": 1,
  "products": [
   {
@@ -11,7 +11,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -23,7 +23,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -35,7 +35,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -47,7 +47,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -59,7 +59,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -71,7 +71,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -83,7 +83,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -95,7 +95,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -107,7 +107,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -119,7 +119,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -131,7 +131,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -143,7 +143,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": null
   },
   {
@@ -155,7 +155,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 3799.0
   },
   {
@@ -167,7 +167,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 5500.0
   },
   {
@@ -179,7 +179,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 7500.0
   },
   {
@@ -191,7 +191,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 17999.0
   },
   {
@@ -203,7 +203,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 3400.0
   },
   {
@@ -215,7 +215,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 1700.0
   },
   {
@@ -227,7 +227,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 200.0
   },
   {
@@ -239,7 +239,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 3899.0
   },
   {
@@ -251,7 +251,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 3899.0
   },
   {
@@ -263,7 +263,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 10999.0
   },
   {
@@ -275,7 +275,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 4999.0
   },
   {
@@ -287,7 +287,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:50Z",
+   "checked_at": "2026-12-30T08:54:48Z",
    "old_price": 1100.0
   },
   {
@@ -299,7 +299,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 666.0
   },
   {
@@ -311,7 +311,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 4100.0
   },
   {
@@ -323,7 +323,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 1680.0
   },
   {
@@ -335,7 +335,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 1150.0
   },
   {
@@ -347,7 +347,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 8500.0
   },
   {
@@ -359,7 +359,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 3200.0
   },
   {
@@ -371,7 +371,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 1100.0
   },
   {
@@ -383,7 +383,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 1500.0
   },
   {
@@ -395,7 +395,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 120.0
   },
   {
@@ -407,7 +407,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 1600.0
   },
   {
@@ -419,7 +419,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 296.5
   },
   {
@@ -431,7 +431,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:55Z",
+   "checked_at": "2026-12-30T08:54:56Z",
    "old_price": 89.5
   },
   {
@@ -443,7 +443,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 599.99
   },
   {
@@ -455,7 +455,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 213.5
   },
   {
@@ -467,7 +467,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 249.99
   },
   {
@@ -479,7 +479,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 249.99
   },
   {
@@ -491,7 +491,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 353.5
   },
   {
@@ -503,7 +503,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 193.5
   },
   {
@@ -515,7 +515,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 193.5
   },
   {
@@ -527,7 +527,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 193.5
   },
   {
@@ -539,7 +539,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 757.99
   },
   {
@@ -551,7 +551,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 744.5
   },
   {
@@ -563,7 +563,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 249.99
   },
   {
@@ -575,7 +575,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:56Z",
+   "checked_at": "2026-12-30T08:54:57Z",
    "old_price": 249.99
   },
   {
@@ -587,7 +587,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 264.0
   },
   {
@@ -599,7 +599,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 264.0
   },
   {
@@ -611,7 +611,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 268.0
   },
   {
@@ -623,7 +623,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 273.0
   },
   {
@@ -635,7 +635,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 272.0
   },
   {
@@ -647,7 +647,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 272.0
   },
   {
@@ -659,7 +659,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 278.0
   },
   {
@@ -671,7 +671,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 280.0
   },
   {
@@ -683,7 +683,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 281.0
   },
   {
@@ -695,7 +695,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 281.0
   },
   {
@@ -707,7 +707,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 284.0
   },
   {
@@ -719,26 +719,11 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:52:57Z",
+   "checked_at": "2026-12-30T08:54:58Z",
    "old_price": 284.0
   }
  ],
- "drops": [
-  {
-   "id": "90d13686e1a5aba7",
-   "store": "amazon",
-   "title": "ماكينة تحضير القهوة التركية مينيو OK0050-04 بلوحة تحكم رقمية مع خاصية الإيقاف التلقائي وبسعة 5 أكواب وقدرة كهربائية من 360 إلى 420 وات من ارزوم اوكا، أسود ونحاس",
-   "url": "https://www.amazon.eg/%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-OK0050-04-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%8A-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D8%B1%D8%B2%D9%88%D9%85/dp/B0GTLCZWVQ",
-   "price": 3065.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T08:52:49Z",
-   "old_price": null,
-   "prev_price": 3069.0,
-   "prev_seen_at": "2026-12-30T08:18:26Z"
-  }
- ],
+ "drops": [],
  "stores": [
   {
    "store": "amazon",
@@ -747,8 +732,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:52:49Z",
-   "started_at": "2026-12-30T08:52:48Z"
+   "checked_at": "2026-12-30T08:54:48Z",
+   "started_at": "2026-12-30T08:54:47Z"
   },
   {
    "store": "noon",
@@ -757,8 +742,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:52:50Z",
-   "started_at": "2026-12-30T08:52:49Z"
+   "checked_at": "2026-12-30T08:54:48Z",
+   "started_at": "2026-12-30T08:54:48Z"
   },
   {
    "store": "jumia",
@@ -767,8 +752,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:52:55Z",
-   "started_at": "2026-12-30T08:52:50Z"
+   "checked_at": "2026-12-30T08:54:56Z",
+   "started_at": "2026-12-30T08:54:48Z"
   },
   {
    "store": "carrefour",
@@ -777,8 +762,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:52:56Z",
-   "started_at": "2026-12-30T08:52:55Z"
+   "checked_at": "2026-12-30T08:54:57Z",
+   "started_at": "2026-12-30T08:54:56Z"
   },
   {
    "store": "raya",
@@ -787,8 +772,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:52:57Z",
-   "started_at": "2026-12-30T08:52:56Z"
+   "checked_at": "2026-12-30T08:54:58Z",
+   "started_at": "2026-12-30T08:54:57Z"
   }
  ],
  "stores_ok": 5,
