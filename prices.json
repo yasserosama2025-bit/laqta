@@ -1,7 +1,583 @@
 {
- "updated_at": "2026-12-30T08:04:12Z",
+ "updated_at": "2026-12-30T08:08:13Z",
  "schema": 1,
  "products": [
+  {
+   "id": "90d13686e1a5aba7",
+   "store": "amazon",
+   "title": "ماكينة تحضير القهوة التركية مينيو OK0050-04 بلوحة تحكم رقمية مع خاصية الإيقاف التلقائي وبسعة 5 أكواب وقدرة كهربائية من 360 إلى 420 وات من ارزوم اوكا، أسود ونحاس",
+   "url": "https://www.amazon.eg/%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-OK0050-04-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%8A-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D8%B1%D8%B2%D9%88%D9%85/dp/B0GTLCZWVQ",
+   "price": 3069.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "24e691662ced3c9b",
+   "store": "amazon",
+   "title": "ماكينة تحضير القهوة ريتش سبين برو من اوكا، نحاسي، ستانلس ستيل",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D9%86%D8%AD%D8%A7%D8%B3%D9%8A%D8%8C-%D8%B3%D8%AA%D8%A7%D9%86%D9%84%D8%B3/dp/B0D3HWTBK7",
+   "price": 5027.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "cd4afb9858fb1a1c",
+   "store": "amazon",
+   "title": "ماكينة تحضير اسبريسو شبه اوتوماتيك من شاومي، مضخة بقوة 20 بار، خزان 0.9 لتر، تصميم صغير، 1350 وات",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A7%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83-%D8%B4%D8%A7%D9%88%D9%85%D9%8A%D8%8C/dp/B0F63Y5YLV",
+   "price": 7600.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "fb9d0292b3045f7b",
+   "store": "amazon",
+   "title": "جهاز تحضير القهوة الاسبريسو من ديلونجي 1100 وات لون اسود EC221.B، ستانلس ستيل",
+   "url": "https://www.amazon.eg/%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%AF%D9%8A%D9%84%D9%88%D9%86%D8%AC%D9%8A-EC221-B%D8%8C-%D8%B3%D8%AA%D8%A7%D9%86%D9%84%D8%B3/dp/B003YC1EB0",
+   "price": 7997.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "c30d4eaab1c4df31",
+   "store": "amazon",
+   "title": "ماكينة صنع القهوة ديكا ستايل موديل EC 685.M من ديلونجي",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D8%B3%D8%AA%D8%A7%D9%8A%D9%84-%D9%85%D9%88%D8%AF%D9%8A%D9%84-%D8%AF%D9%8A%D9%84%D9%88%D9%86%D8%AC%D9%8A/dp/B0915K949D",
+   "price": 8399.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "8b491a24f43e8240",
+   "store": "amazon",
+   "title": "ارزوم اوكا ماكينة تحضير الاسبريسو شبه الاوتوماتيكية OK0034 - (مع فوهة بخار) اسود - نحاسي",
+   "url": "https://www.amazon.eg/%D8%A7%D8%B1%D8%B2%D9%88%D9%85-%D8%A7%D9%88%D9%83%D8%A7-%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A7%D9%84%D8%A7%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9/dp/B0DSJQYY8H",
+   "price": 10680.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "cadf332d8cae0901",
+   "store": "amazon",
+   "title": "ماكينة تحضير اسبريسو سولو ام شبه أوتوماتيكية من اوكا، أسود كوبر، OK0032-04",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A3%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9-OK0032-04/dp/B0DSJS79Q2",
+   "price": 11940.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "81f538e3126dd908",
+   "store": "amazon",
+   "title": "ماكينة تحضير إسبريسو سولو ام شبه أوتوماتيكية من اوكا، أسود كروم، OK0032-05",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D8%A5%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A3%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9-OK0032-05/dp/B0DSJR2TXW",
+   "price": 12090.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "d41245abd8359c69",
+   "store": "amazon",
+   "title": "ماكينة قهوة باريستا ديديكا ديو EC890.GR من ديلونجي بمضخة، للاسبريسو والقهوة الباردة، ماكينة يدوية مع عصا بخار لفن اللاتيه، عرض 15 سم، 2 اسبريسو، شاشة لمس، لأكوا",
+   "url": "https://www.amazon.eg/EC890-GR-%D8%AF%D9%8A%D9%84%D9%88%D9%86%D8%AC%D9%8A-%D9%84%D9%84%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9%D8%8C-%D8%A7%D9%84%D9%84%D8%A7%D8%AA%D9%8A%D9%87%D8%8C/dp/B0DWFVBL9V",
+   "price": 12900.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "f52b72c3bac61a57",
+   "store": "amazon",
+   "title": "ماكينة تحضير القهوة التركي اليت اوتوماتيك موديل Ok0040-20 من اورزم اوكا، أسود وكروم",
+   "url": "https://www.amazon.eg/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A-%D8%A7%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83-Ok0040-20/dp/B0FH5G26VP",
+   "price": 14977.2,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "f1ea0a057d1866e6",
+   "store": "amazon",
+   "title": "ماكينة قهوة Philips 3300 LatteGo من الحبوب للكوب، 6 مشروبات، كروم أسود | شاشة لمس ملونة، تقنية SilentBrew أهدأ بنسبة 40%، مطحنة سيراميك 100%، فلتر AquaClean، ما",
+   "url": "https://www.amazon.eg/%D9%85%D8%B4%D8%B1%D9%88%D8%A8%D8%A7%D8%AA%D8%8C-SilentBrew-AquaClean%D8%8C-EP3347-90/dp/B0CDCFH17J",
+   "price": 35000.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "ad506f126d831b38",
+   "store": "amazon",
+   "title": "ماكينة صنع قهوة أوتوماتيكية بالكامل EXAM440.55.BG ريفيليا من ديلونجي، للاتيه كريما ساخن، صانع رغوة حليب أوتوماتيكي من الحبوب إلى الكوب، 16 وصفة قهوة، تصميم صغير",
+   "url": "https://www.amazon.eg/%D8%A3%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-EXAM440-55-BG-%D8%AF%D9%8A%D9%84%D9%88%D9%86%D8%AC%D9%8A%D8%8C-%D8%A3%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A/dp/B0CK4R2WR5",
+   "price": 66999.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:06Z",
+   "old_price": null
+  },
+  {
+   "id": "fae2347134ee4077",
+   "store": "noon",
+   "title": "ماكينة صنع القهوة التركية 500 ml 600 W Sk-214 أسود/ فضي",
+   "url": "https://www.noon.com/egypt-ar/turkish-coffee-maker-500-ml-600-w-sk-214-silver-black/N51438100A/p/",
+   "price": 415.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 650.0
+  },
+  {
+   "id": "c013fc50f634d889",
+   "store": "noon",
+   "title": "سخان ماء كهربائي ديجتال هيروبلس من اوليمبيك الكتريك، مطلي بطلاء المينا، سعة 50 لتر",
+   "url": "https://www.noon.com/egypt-ar/olympic-electric-heroplus-digital-electric-water-heater-enamel-coated-50-liter-capacity/Z0224E3D6694C8F55EBCBZ/p/",
+   "price": 4800.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 7500.0
+  },
+  {
+   "id": "e98098be49574ef4",
+   "store": "noon",
+   "title": "ماكينة تحضير قهوة باريستا بمضخة اسبريسو ديديكا من ديلونجي لتحضير امريكانو وكابتشينو ولاتيه وماكياتو واسبريسو EC685.M فضي 1.1 L 1450 W EC685.M متعدد الألوان",
+   "url": "https://www.noon.com/egypt-ar/dedica-coffee-machine-barista-pump-espresso-and-cappuccino-maker-ground-coffee-and-ese-pods-can-be-used-milk-frother-for-latte-macchiato-and-more-1-1-l-1450-w-ec685-m-silver-black/N18169158A/p/",
+   "price": 8200.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 12732.0
+  },
+  {
+   "id": "32b664af5307a2f7",
+   "store": "noon",
+   "title": "غلاية كهربائية ستانلس ستيل براون، 1.7 لتر، 2200 واط، أبيض 1.7 L 2200 W WK 1500 WH",
+   "url": "https://www.noon.com/egypt-ar/braun-stainless-steel-electric-kettle-1-7-liter-2200-watt-white-1-7-l-2200-w-wk-1500-wh-white/N72566328V/p/",
+   "price": 2429.43,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 3760.0
+  },
+  {
+   "id": "b1dd83d9769ac427",
+   "store": "noon",
+   "title": "غسالة أطباق 14 فرد 60سم شاشة ليد نصف حمولة بخار مكثف مع التعقيم 5 برامج أسود 14 L 18 kW BDFN15420B أسود",
+   "url": "https://www.noon.com/egypt-ar/freestanding-dishwasher-5-programs-with-steam-gloss-and-half-load-14-l-18-kw-bdfn15420b-piano-black/N53377498A/p/",
+   "price": 19199.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 29000.0
+  },
+  {
+   "id": "0d1527092ddcacaa",
+   "store": "noon",
+   "title": "قلاية هوائية بلاك + ديكر 8 لتر، 1700 واط، تحكم لمسي رقمي، سلة مستطيلة واسعة، 7 وظائف مسبقة، تقنية الحمل الهوائي السريع، درجة حرارة قابلة للتعديل، طهي بدون دخان،",
+   "url": "https://www.noon.com/egypt-ar/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/",
+   "price": 5299.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 7999.0
+  },
+  {
+   "id": "5a7265de5ab75fb8",
+   "store": "noon",
+   "title": "خلاط زجاجي وأداة تحضير السموذي مع مطحنة، وقطاعة، وخاصية تكسير الثلج 2 L 1000 W BLM45.720SS فضيّ / صافي / أسود",
+   "url": "https://www.noon.com/egypt-ar/glass-jar-blender-with-grinder-and-chopper-mills-2-l-1000-w-blm45-720ss-silver-clear-black/N41645928A/p/",
+   "price": 3329.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 4999.0
+  },
+  {
+   "id": "b6299dfd80bc1020",
+   "store": "noon",
+   "title": "مكواة بخار بقاعدة سيراميك (طراز PI-2200W)، خزان سعة 350 مل، مكونات إيطالية، لون أزرق. 0.1 L 2200 W PI-2200W",
+   "url": "https://www.noon.com/egypt-ar/steam-iron-with-ceramic-soleplate-pi-2200w-350l-tank-italian-components-blue-0-1-l-2200-w-pi-2200w-blue/N70408372V/p/",
+   "price": 939.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 1399.0
+  },
+  {
+   "id": "6b1bafbafbde0e79",
+   "store": "noon",
+   "title": "Family Glass Kettle 2L PK-1000 2200W Italian Components Black 2 L 2200 W PK-1000 Multicolour",
+   "url": "https://www.noon.com/egypt-ar/family-glass-kettle-2l-pk-1000-2200w-italian-components-black-2-l-2200-w-pk-1000-multicolour/N70396166V/p/",
+   "price": 680.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 999.0
+  },
+  {
+   "id": "b5e078191b896d4a",
+   "store": "noon",
+   "title": "ميكروويف طراز Ngm-2002 20 L 1200 W MW20-JA11A فضي/أسود",
+   "url": "https://www.noon.com/egypt-ar/microwave-20-l-1200-w-mw20-ja11a-black/N46938459A/p/",
+   "price": 3799.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 5500.0
+  },
+  {
+   "id": "82b16d3fdfc2181b",
+   "store": "noon",
+   "title": "ميزان ذكي S200، ميزان حمام رقمي مع بلوتوث، سعة 150 كجم، أبيض",
+   "url": "https://www.noon.com/egypt-ar/smart-scale-s200-digital-bathroom-scale-150-kg-with-bluetooth-mjtzc02ym-white/N70185585V/p/",
+   "price": 899.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 1300.0
+  },
+  {
+   "id": "e14f82ec43999696",
+   "store": "noon",
+   "title": "دفاية بمروحة ذات حافة عمودية مع 3 إعدادات للطاقة 2000 W HFS50B20.GR",
+   "url": "https://www.noon.com/egypt-ar/vertical-edge-fan-heater-sage-with-3-power-settings-2000-w-hfs50b20-gr-green-and-white/N70029788V/p/",
+   "price": 2790.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:07Z",
+   "old_price": 3999.0
+  },
+  {
+   "id": "7ea2ee317bc234b2",
+   "store": "jumia",
+   "title": "Toshiba فرن ميكروويف توشيبا سعة 45 لتر (سولو) 1200 واط - Origin Inverter ML3-EM45PFI(MB)",
+   "url": "https://www.jumia.com.eg/ar/toshiba-microwave-45-liters-solo-1200w-origin-inverter-ml3-em45pfimb-134766806.html",
+   "price": 9249.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 10043.0
+  },
+  {
+   "id": "9701ade868bd3859",
+   "store": "jumia",
+   "title": "Midea غسالة أطباق MDWPF1333C(S)-W-EG - Silver",
+   "url": "https://www.jumia.com.eg/ar/midea-dishwasher-mdwpf1333cs-w-eg-13-place-sets-silver-134040754.html",
+   "price": 15694.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 17039.0
+  },
+  {
+   "id": "b60f28d20aff9cc6",
+   "store": "jumia",
+   "title": "Unionaire ثلاجة يونيون اير ديفروست 350 لتر 2 باب رمادي",
+   "url": "https://www.jumia.com.eg/ar/unionaire-defrost-refrigerator-350-liters-2-doors-top-freezer-rd-350vva-dsh-grey-134039671.html",
+   "price": 12149.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 13175.0
+  },
+  {
+   "id": "f44bdf09a31af720",
+   "store": "jumia",
+   "title": "INtex CURTAINS HOUSE ستائر كتان من إنتكس، مزودة بحلقات معدنية - لون أبيض كريمي",
+   "url": "https://www.jumia.com.eg/ar/intex-curtains-house-linen-curtains-grommets-off-white-22678135.html",
+   "price": 646.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 700.0
+  },
+  {
+   "id": "8826bc0a38dc9f6e",
+   "store": "jumia",
+   "title": "Unionaire ثلاجة يونيونير RD-320VVA-DASH - سعة 310 لتر - بابان - فضي اللون - مزودة بخاصية إذابة الثلج",
+   "url": "https://www.jumia.com.eg/ar/unionaire-rd-320vva-dash-310l-defrost-refrigerator-2-doors-silver-128950095.html",
+   "price": 11099.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 12000.0
+  },
+  {
+   "id": "1a64c8dd80c34bcf",
+   "store": "jumia",
+   "title": "Zanussi زانوسي كول ماكس بوتاجاز 5 شعلة 60*90 بالمروحة أمان كامل أستانلس - الاصدار الحديث - ZCG94396X",
+   "url": "https://www.jumia.com.eg/ar/zanussi-zanussi-free-standing-cooker-zanussi-90-cool-max-new-edition-hot-cooling-fan-digital-timer-cast-iron-pan-support-full-safety-brushed-stainless-steel-zcg94396xb-23168917.html",
+   "price": 16999.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 18358.92
+  },
+  {
+   "id": "e28b327e478ec15f",
+   "store": "jumia",
+   "title": "Al Watanya منظم ثلاجة الوطنية - 2 قطعة",
+   "url": "https://www.jumia.com.eg/ar/refrigerator-organizer-2-pieces-al-watanya-mpg726959.html",
+   "price": 167.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 180.0
+  },
+  {
+   "id": "07457781f21bc01b",
+   "store": "jumia",
+   "title": "INtex CURTAINS HOUSE ستائر كتان طبيعية لغرف النوم و المعيشة- حلقات معدن - قطعة واحدة - بيچ",
+   "url": "https://www.jumia.com.eg/ar/intex-curtains-house-natural-linen-curtains-for-bedroom-grommet-thick-linen-semi-sheer-drapes-light-filtering-privacy-window-treatments-curtains-for-living-room-39620245.html",
+   "price": 516.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 555.0
+  },
+  {
+   "id": "709c04a82856ea4b",
+   "store": "jumia",
+   "title": "ARGOSTA ثلاجة 403 لتر صنع في تركيا AR-RF-463-B",
+   "url": "https://www.jumia.com.eg/ar/argosta-refrigerator-ar-rf-463-b-403-l-made-in-turkey-134021099.html",
+   "price": 16999.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 18245.0
+  },
+  {
+   "id": "7301069c8ad58a4f",
+   "store": "jumia",
+   "title": "Arion مكواة بخار سيراميك من أريون، 2400 واط، AR-619",
+   "url": "https://www.jumia.com.eg/ar/arion-ceramic-steam-iron-2400w-ar-619-133633377.html",
+   "price": 1234.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 1319.0
+  },
+  {
+   "id": "7c36ea5fb10d6a47",
+   "store": "jumia",
+   "title": ".منظم دولاب معلق - 4 أرفف",
+   "url": "https://www.jumia.com.eg/ar/generic-4-shelf-hanging-closet-organizer-134526976.html",
+   "price": 199.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 212.0
+  },
+  {
+   "id": "6e34f572657e2ea5",
+   "store": "jumia",
+   "title": "Arion خلاط يدوي 1X1 - 900 واط، موديل AR- 1-IN-1",
+   "url": "https://www.jumia.com.eg/ar/arion-hand-blender-1x1-900w-model-ar-1-in-1-133890015.html",
+   "price": 1306.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:11Z",
+   "old_price": 1375.0
+  },
+  {
+   "id": "093942f1aa5aa232",
+   "store": "carrefour",
+   "title": "جل الاستحمام موود شيري برست - 750 جرام",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/shower-gel-beauty/mood-cherry-burst-shower-gel-750/p/659151",
+   "price": 89.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 129.99
+  },
+  {
+   "id": "cc08dad5008f3689",
+   "store": "carrefour",
+   "title": "جل الاستحمام موود نعيم الزهور - 750 جرام",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/shower-gel-beauty/mood-flower-bliss-shower-gel-750/p/659149",
+   "price": 89.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 129.99
+  },
+  {
+   "id": "ca01bfc753297f57",
+   "store": "carrefour",
+   "title": "مود بالي شاور جل - 750 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/shower-gel-beauty/mood-bali-shower-gel-750ml/p/582880",
+   "price": 89.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 129.99
+  },
+  {
+   "id": "f567f68792410196",
+   "store": "carrefour",
+   "title": "جل الاستحمام موود جوز هند كريمى - 750 جرام",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/shower-gel-creamy/mood-creamy-coconut-shower-gel-750/p/659152",
+   "price": 89.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 129.99
+  },
+  {
+   "id": "9d1eae621d024ed8",
+   "store": "carrefour",
+   "title": "مود هاواي شاور جل - 750 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/shower-gel-beauty/mood-hawaii-shower-gel-750ml/p/582882",
+   "price": 89.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 129.99
+  },
+  {
+   "id": "ef90391044d4c7e4",
+   "store": "carrefour",
+   "title": "مود سانتوريني شاور جل - 750 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/shower-gel-beauty/mood-santorini-shower-gel-750ml/p/582883",
+   "price": 89.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 129.99
+  },
+  {
+   "id": "0cc7ee37b81f8fc3",
+   "store": "carrefour",
+   "title": "حليب مبخر بونو - 170 جم",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/baking-and-cooking-creams/buno-cream-tin-150g/p/675679",
+   "price": 34.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 49.99
+  },
+  {
+   "id": "fd721f0700b3374f",
+   "store": "carrefour",
+   "title": "مسحوق غسيل اريال اوتوماتيك بلمسة داوني - 10 كجم",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/automatic-powder-detergent/ariel-automatictouch-of-downy10k/p/691468",
+   "price": 629.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 853.5
+  },
+  {
+   "id": "e74a3afdb03bc922",
+   "store": "carrefour",
+   "title": "جليسوليد لوشن الجسم للبشرة الحساسة - 500 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/body-lotion-creams/glysolid-lotion-500-ml-senstive/p/590930",
+   "price": 229.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 281.99
+  },
+  {
+   "id": "fa5da21113f812cc",
+   "store": "carrefour",
+   "title": "جليسوليد لوشن الجسم بالمسك للبشرة الجافة والعادية - 500 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/body-lotion-creams/glysolid-lotion-500-ml-musk/p/590931",
+   "price": 229.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 281.99
+  },
+  {
+   "id": "53028bda4680b52f",
+   "store": "carrefour",
+   "title": "بامبرز حفاضات - مقاس 4 - 80 حفاضة",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/baby-pants/pampers-diapers-pants-4-80d/p/603015",
+   "price": 449.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 549.99
+  },
+  {
+   "id": "59d6f924b135d3ef",
+   "store": "carrefour",
+   "title": "مسحوق غسيل باهي للغسالات الأوتوماتيكية قليل الرغوة برائحة نسيم الزهور - 2.5 كجم + 300 جم",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/automatic-powder-detergent/bahi-ls-powder-flower-25kg-300g/p/690276",
+   "price": 179.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T08:08:12Z",
+   "old_price": 213.5
+  },
   {
    "id": "f61802bd0cdb154c",
    "store": "raya",
@@ -11,7 +587,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 37.0
   },
   {
@@ -23,7 +599,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 81.0
   },
   {
@@ -35,7 +611,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 98.0
   },
   {
@@ -47,7 +623,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 33.0
   },
   {
@@ -59,7 +635,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 99.0
   },
   {
@@ -71,7 +647,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 110.0
   },
   {
@@ -83,7 +659,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 89.0
   },
   {
@@ -95,7 +671,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 75.0
   },
   {
@@ -107,7 +683,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 108.0
   },
   {
@@ -119,7 +695,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 80.0
   },
   {
@@ -131,7 +707,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 54.0
   },
   {
@@ -143,7 +719,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T08:04:12Z",
+   "checked_at": "2026-12-30T08:08:13Z",
    "old_price": 54.0
   }
  ],
@@ -151,38 +727,42 @@
   {
    "store": "amazon",
    "name": "أمازون مصر",
-   "ok": false,
-   "http": 0,
-   "items": 0,
-   "note": "KeyError: 'link_re'",
-   "checked_at": "2026-12-30T08:03:59Z"
+   "ok": true,
+   "http": 200,
+   "items": 12,
+   "note": "",
+   "checked_at": "2026-12-30T08:08:06Z",
+   "started_at": "2026-12-30T08:08:06Z"
   },
   {
    "store": "noon",
    "name": "نون",
-   "ok": false,
-   "http": 0,
-   "items": 0,
-   "note": "KeyError: 'link_re'",
-   "checked_at": "2026-12-30T08:04:00Z"
+   "ok": true,
+   "http": 200,
+   "items": 12,
+   "note": "",
+   "checked_at": "2026-12-30T08:08:07Z",
+   "started_at": "2026-12-30T08:08:06Z"
   },
   {
    "store": "jumia",
    "name": "جوميا",
-   "ok": false,
-   "http": 0,
-   "items": 0,
-   "note": "KeyError: 'link_re'",
-   "checked_at": "2026-12-30T08:04:11Z"
+   "ok": true,
+   "http": 200,
+   "items": 12,
+   "note": "",
+   "checked_at": "2026-12-30T08:08:11Z",
+   "started_at": "2026-12-30T08:08:07Z"
   },
   {
    "store": "carrefour",
    "name": "كارفور مصر",
-   "ok": false,
-   "http": 0,
-   "items": 0,
-   "note": "KeyError: 'link_re'",
-   "checked_at": "2026-12-30T08:04:11Z"
+   "ok": true,
+   "http": 200,
+   "items": 12,
+   "note": "",
+   "checked_at": "2026-12-30T08:08:12Z",
+   "started_at": "2026-12-30T08:08:11Z"
   },
   {
    "store": "raya",
@@ -191,10 +771,10 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T08:04:12Z",
-   "started_at": "2026-12-30T08:04:11Z"
+   "checked_at": "2026-12-30T08:08:13Z",
+   "started_at": "2026-12-30T08:08:12Z"
   }
  ],
- "stores_ok": 1,
+ "stores_ok": 5,
  "stores_total": 5
 }
