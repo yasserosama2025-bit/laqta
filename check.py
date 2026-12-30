@@ -298,11 +298,14 @@ def select(items, cap):
         return -1
 
     ranked.sort(key=lambda i: (-disc(i), i["price"]))
-    out = ranked[:cap]
-    if len(ranked) > cap:
+    # لو عندنا خصومات كفاية، الدورة تلف حوالين المخفّض بس
+    discounted = [i for i in ranked if i.get("old_price")]
+    pool = discounted if len(discounted) >= cap else ranked
+    out = pool[:cap]
+    if len(pool) > cap:
         bucket = int(time.time() // 900)
-        off = (bucket * cap) % len(ranked)
-        doubled = ranked + ranked
+        off = (bucket * cap) % len(pool)
+        doubled = pool + pool
         out = doubled[off:off + cap]
     return out
 
