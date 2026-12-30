@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-30T07:13:20Z",
+ "updated_at": "2026-12-30T07:19:11Z",
  "schema": 1,
  "stores": [
   {
    "store": "amazon",
    "name": "أمازون مصر",
-   "ok": true,
-   "http": 200,
-   "items": 12,
-   "note": "",
-   "checked_at": "2026-12-30T07:11:36Z",
-   "started_at": "2026-12-30T07:11:31Z"
+   "ok": false,
+   "http": 503,
+   "items": 0,
+   "note": "اتفتحت 3385 بايت لكن مفيش منتجات مستخرجة",
+   "checked_at": "2026-12-30T07:18:57Z",
+   "started_at": "2026-12-30T07:18:50Z"
   },
   {
    "store": "noon",
    "name": "نون",
-   "ok": false,
-   "http": 404,
-   "items": 0,
-   "note": "اتفتحت 163213 بايت لكن مفيش منتجات مستخرجة",
-   "checked_at": "2026-12-30T07:13:13Z",
-   "started_at": "2026-12-30T07:11:36Z"
+   "ok": true,
+   "http": 200,
+   "items": 12,
+   "note": "",
+   "checked_at": "2026-12-30T07:18:59Z",
+   "started_at": "2026-12-30T07:18:57Z"
   },
   {
    "store": "jumia",
@@ -29,18 +29,18 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T07:13:18Z",
-   "started_at": "2026-12-30T07:13:13Z"
+   "checked_at": "2026-12-30T07:19:09Z",
+   "started_at": "2026-12-30T07:18:59Z"
   },
   {
    "store": "carrefour",
    "name": "كارفور مصر",
-   "ok": false,
+   "ok": true,
    "http": 200,
-   "items": 0,
-   "note": "اتفتحت 675123 بايت لكن مفيش منتجات مستخرجة",
-   "checked_at": "2026-12-30T07:13:19Z",
-   "started_at": "2026-12-30T07:13:18Z"
+   "items": 12,
+   "note": "",
+   "checked_at": "2026-12-30T07:19:10Z",
+   "started_at": "2026-12-30T07:19:09Z"
   },
   {
    "store": "raya",
@@ -49,8 +49,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T07:13:20Z",
-   "started_at": "2026-12-30T07:13:19Z"
+   "checked_at": "2026-12-30T07:19:11Z",
+   "started_at": "2026-12-30T07:19:10Z"
   }
  ]
 }
