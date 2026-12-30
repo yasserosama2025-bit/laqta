@@ -1,0 +1,29 @@
+name: فحص العروض
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: offers-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: فحص المتاجر
+        run: python3 check.py
+      - name: حفظ النتيجة
+        run: |
+          git config user.name "laqta"
+          git config user.email "laqta@users.noreply.github.com"
+          git add -A prices.json status.json
+          if git diff --staged --quiet; then
+            echo "مفيش تغيير في الملفات"
+          else
+            git commit -m "تحديث العروض"
+            git push
+          fi
