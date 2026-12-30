@@ -30,7 +30,8 @@ PER_STORE_CAP = 12
 
 STORES = [
     {"id": "amazon", "name": "أمازون مصر", "kind": "amazon", "ua": "browser",
-     "url": "https://www.amazon.eg/deals"},
+     "url": "https://www.amazon.eg/deals",
+     "alt_url": "https://www.amazon.eg/gp/goldbox"},
     {"id": "noon", "name": "نون", "kind": "noon", "ua": "browser",
      "url": "https://www.noon.com/egypt-ar/home-and-kitchen/appliances-deals/"},
     {"id": "jumia", "name": "جوميا", "kind": "jumia", "ua": "bot",
@@ -328,7 +329,21 @@ def check_store(s):
                              headers={"Content-Type": "application/json"})
         items = parse_raya(status, text) if status == 200 else []
     else:
-        status, text = fetch(s["url"], ua=ua_main,
+        hdrs = None
+        if sid == "amazon":
+            hdrs = {
+                "Accept": ("text/html,application/xhtml+xml,application/xml;q=0.9,"
+                           "image/avif,image/webp,*/*;q=0.8"),
+                "Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8,en;q=0.7",
+                "Upgrade-Insecure-Requests": "1",
+                "Sec-Fetch-Dest": "document",
+                "Sec-Fetch-Mode": "navigate",
+                "Sec-Fetch-Site": "same-origin",
+                "Sec-Fetch-User": "?1",
+                "Referer": "https://www.amazon.eg/",
+                "Cache-Control": "no-cache",
+            }
+        status, text = fetch(s["url"], ua=ua_main, headers=hdrs,
                              tries=4 if sid == "amazon" else 3)
         if status != 200:
             # بعض المتاجر بتبلوك يوزر-إيجنت وبتسمح بواحد تاني
@@ -343,6 +358,14 @@ def check_store(s):
             items = parse_noon(text)
         elif s["kind"] == "carrefour":
             items = parse_carrefour(text)
+        if not items and s.get("alt_url"):
+            st2, t2 = fetch(s["alt_url"], ua=ua_main, headers=hdrs,
+                            tries=4 if sid == "amazon" else 3)
+            if st2 == 200:
+                more = (parse_amazon(t2) if sid == "amazon"
+                        else parse_generic(t2, sid, s.get("link_re", ""), s.get("site", "")))
+                if more:
+                    items, status, text = more, st2, t2
         else:
             items = parse_generic(text, sid, s["link_re"], s.get("site", ""))
 
