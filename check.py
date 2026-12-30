@@ -110,12 +110,12 @@ def item_id(store, url):
     return hashlib.sha1(("%s|%s" % (store, url)).encode("utf-8")).hexdigest()[:16]
 
 
-def make_item(store, title, url, price, site=None):
+def make_item(store, title, url, price, site=None, old=None):
     if not title or not price or price <= 0:
         return None
     if url.startswith("/") and site:
         url = site.rstrip("/") + url
-    return {
+    item = {
         "id": item_id(store, url),
         "store": store,
         "title": title[:160],
@@ -126,6 +126,9 @@ def make_item(store, title, url, price, site=None):
         "ok": True,
         "checked_at": now(),
     }
+    # السعر القديم بيتكتب بس لو الصفحة نفسها فيها سعر مشطوب. مفيش استنتاج.
+    item["old_price"] = round(float(old), 2) if (old and old > price) else None
+    return item
 
 
 # ---------- per-store parsers ----------
@@ -150,7 +153,9 @@ def parse_noon(html):
         if url in seen:
             continue
         seen.add(url)
-        it = make_item("noon", clean(n.group(1)), url, float(price))
+        reg = pp.group(1) if pp else None
+        it = make_item("noon", clean(n.group(1)), url, float(price),
+                       old=float(reg) if reg else None)
         if it:
             out.append(it)
     return out
@@ -167,7 +172,9 @@ def parse_carrefour(html):
         title = clean(m.group(2))
         w = html[m.end():m.end() + 1500]
         p = re.search(r'EGP</span><span[^>]*>([\d.,]+)', w)
-        it = make_item("carrefour", title, url, num(p.group(1)) if p else None)
+        o = re.search(r'EGP</span><span[^>]*>[\d.,]+</span><div[^>]*>([\d.,]+)<', w)
+        it = make_item("carrefour", title, url, num(p.group(1)) if p else None,
+                       old=num(o.group(1)) if o else None)
         if it:
             out.append(it)
     return out
@@ -201,12 +208,14 @@ def parse_jumia(html):
         a = re.search(r'href="([^"]+\.html)"', blk)
         n = re.search(r'class="name[^"]*">([^<]+)<', blk)
         p = re.search(r'class="prc[^"]*">([^<]+)<', blk)
+        o = re.search(r'class="old">([^<]+)<', blk)
         if not (a and n and p):
             continue
         url = a.group(1)
         if url.startswith("/"):
             url = "https://www.jumia.com.eg" + url
-        it = make_item("jumia", clean(n.group(1)), url, num(p.group(1)))
+        it = make_item("jumia", clean(n.group(1)), url, num(p.group(1)),
+                       old=num(o.group(1)) if o else None)
         if it:
             out.append(it)
     return out
@@ -222,11 +231,13 @@ def parse_raya(status, body):
     out = []
     for p in items:
         try:
-            price = p["price_range"]["minimum_price"]["final_price"]["value"]
+            mp = p["price_range"]["minimum_price"]
+            price = mp["final_price"]["value"]
+            old = (mp.get("regular_price") or {}).get("value")
         except Exception:
-            price = None
+            price, old = None, None
         url = "https://www.rayashop.com/ar/" + (p.get("url_key") or "")
-        it = make_item("raya", clean(p.get("name", "")), url, price)
+        it = make_item("raya", clean(p.get("name", "")), url, price, old=old)
         if it:
             out.append(it)
     return out
@@ -254,6 +265,48 @@ def parse_generic(html, store, link_re, site):
     return out
 
 
+
+def note_for(status, items):
+    """ملاحظة قصيرة بالمصري تظهر للمستخدم لو المتجر فشل. مفيش تفاصيل تقنية هنا."""
+    if items:
+        return ""
+    if status == 0:
+        return "مش عارف يوصل للمتجر"
+    if status in (401, 403):
+        return "المتجر رفض القراءة"
+    if status == 404:
+        return "الصفحة مش موجودة"
+    if status >= 500:
+        return "المتجر مرجعش رد"
+    return "الصفحة مفيهاش أسعار"
+
+
+
+def select(items, cap):
+    """يرتّب بالخصم (لو معروف) وياخد شريحة بتتغيّر كل دورة عشان المجموعة تتبدّل."""
+    if not items:
+        return []
+    uniq = {}
+    for it in items:
+        uniq.setdefault(it["id"], it)
+    ranked = list(uniq.values())
+
+    def disc(it):
+        old = it.get("old_price")
+        if old and old > it["price"] > 0:
+            return 1 - it["price"] / old
+        return -1
+
+    ranked.sort(key=lambda i: (-disc(i), i["price"]))
+    out = ranked[:cap]
+    if len(ranked) > cap:
+        bucket = int(time.time() // 900)
+        off = (bucket * cap) % len(ranked)
+        doubled = ranked + ranked
+        out = doubled[off:off + cap]
+    return out
+
+
 # ---------- main ----------
 
 def check_store(s):
@@ -263,14 +316,14 @@ def check_store(s):
     ua_alt = UA_BROWSER if s.get("ua") == "bot" else UA_BOT
     if s["kind"] == "raya":
         body = json.dumps({
-            "query": "{products(search:\"\",pageSize:%d){items{name sku url_key "
-                     "price_range{minimum_price{final_price{value currency}}}}}}"
-                     % (PER_STORE_CAP * 2)
+            "query": "{products(filter:{price:{from:\"1\",to:\"1000000\"}},"
+                     "pageSize:120,sort:{price:ASC}){total_count items{name url_key "
+                     "price_range{minimum_price{final_price{value currency} "
+                     "regular_price{value}}}}}}"
         }).encode("utf-8")
         status, text = fetch(s["url"], data=body, ua=ua_main,
                              headers={"Content-Type": "application/json"})
         items = parse_raya(status, text) if status == 200 else []
-        note = "" if items else "GraphQL رجع %s: %s" % (status, text[:160])
     else:
         status, text = fetch(s["url"], ua=ua_main,
                              tries=4 if sid == "amazon" else 3)
@@ -289,19 +342,21 @@ def check_store(s):
             items = parse_carrefour(text)
         else:
             items = parse_generic(text, sid, s["link_re"], s.get("site", ""))
-        note = "" if items else "اتفتحت %s بايت لكن مفيش منتجات مستخرجة" % len(text)
 
+    total = len(items)
+    items = select(items, PER_STORE_CAP)
     ok = status == 200 and len(items) > 0
+    note = note_for(status, items)
     return {
         "store": sid,
         "name": s["name"],
         "ok": ok,
         "http": status,
-        "items": len(items[:PER_STORE_CAP]),
+        "items": len(items),
         "note": note,
         "checked_at": now(),
         "started_at": started,
-    }, items[:PER_STORE_CAP]
+    }, items
 
 
 def main():
