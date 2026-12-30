@@ -1,17 +1,42 @@
 {
- "updated_at": "2026-12-30T07:19:11Z",
+ "updated_at": "2026-12-30T07:31:07Z",
  "schema": 1,
  "products": [
   {
-   "id": "5ae312a8de01dd2a",
+   "id": "82b16d3fdfc2181b",
    "store": "noon",
-   "title": "خلاط قائم متعدد الوظائف 1000 واط، سعة 6 لتر، 10 سرعات، أبيض – (MKM100-B5)",
-   "url": "https://www.noon.com/egypt-ar/1000w-multifunction-stand-mixer-kitchen-machine-6l-capacity-10-speeds-white-mkm100-b5-6-l-1000-w-mkm100-white/N70138687V/p/",
-   "price": 17665.0,
+   "title": "ميزان ذكي S200، ميزان حمام رقمي مع بلوتوث، سعة 150 كجم، أبيض",
+   "url": "https://www.noon.com/egypt-ar/smart-scale-s200-digital-bathroom-scale-150-kg-with-bluetooth-mjtzc02ym-white/N70185585V/p/",
+   "price": 899.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 1300.0
+  },
+  {
+   "id": "e14f82ec43999696",
+   "store": "noon",
+   "title": "دفاية بمروحة ذات حافة عمودية مع 3 إعدادات للطاقة 2000 W HFS50B20.GR",
+   "url": "https://www.noon.com/egypt-ar/vertical-edge-fan-heater-sage-with-3-power-settings-2000-w-hfs50b20-gr-green-and-white/N70029788V/p/",
+   "price": 2790.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 3999.0
+  },
+  {
+   "id": "49e1967c93fc6e9e",
+   "store": "noon",
+   "title": "قلاية هوائية بلاك آند ديكر 1700 واط - سعة 8 لتر، تحكم لمسي رقمي، 7 وظائف مسبقة، مؤقت درجة حرارة قابل للتعديل، دوران هواء سريع، تنبيه هز، لوحة مقرمشة قابلة للإزا",
+   "url": "https://www.noon.com/egypt-ar/black-decker-1700w-air-fryer-8l-capacity-digital-touch-control-7-preset-functions-adjustable-temp-timer-rapid-air-convection-shake-alert-removable-crisper-plate-saf80-b5-8-l-1700-w-saf80-b5-black/N70131919V/p/",
+   "price": 5299.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 7499.0
   },
   {
    "id": "8ee33ed9e05623cc",
@@ -22,106 +47,44 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 1200.0
   },
   {
-   "id": "5f42028945466164",
+   "id": "bd670cf780bab3cf",
    "store": "noon",
-   "title": "خلاط يدوي 3 في 1 من OPTIX، بقوة 1200 واط مع عمود ستانلس ستيل، مضرب خفق وكوب قياس 800 مل",
-   "url": "https://www.noon.com/egypt-ar/optix-3-in-1-hand-blender-1200w-immersion-stick-with-stainless-steel-shaft-whisk-800ml-beaker/ZB3C4291CC32D58914E03Z/p/",
-   "price": 999.0,
+   "title": "موقد كهربائي محمول يعمل بالأشعة تحت الحمراء بمؤقت رقمي من سلفير كريست بقوة 3500 واط، شاشة LED تعمل باللمس، تصميم مقبض مضاد للحروق (ذهبي)",
+   "url": "https://www.noon.com/egypt-ar/silvercrest-3500w-portable-infrared-electric-stove-with-digital-timer-led-touch-screen-anti-scald-handle-design-gold/Z4D4E3219AA5B5BC19BE6Z/p/",
+   "price": 1029.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 1399.0
   },
   {
-   "id": "0d1527092ddcacaa",
+   "id": "d426fd0055221721",
    "store": "noon",
-   "title": "قلاية هوائية بلاك + ديكر 8 لتر، 1700 واط، تحكم لمسي رقمي، سلة مستطيلة واسعة، 7 وظائف مسبقة، تقنية الحمل الهوائي السريع، درجة حرارة قابلة للتعديل، طهي بدون دخان،",
-   "url": "https://www.noon.com/egypt-ar/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/",
-   "price": 5299.0,
+   "title": "مفرمة لحم ومقشرة ثوم 700 واط، 1.5 لتر، 6 شفرات - أسود أبيض40544",
+   "url": "https://www.noon.com/egypt-ar/meat-grinder-and-garlic-peeler-40544-1-5-liter-6-blades-multicolour-700-watt/ZE0798D1D142CCF1410FFZ/p/",
+   "price": 1178.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 1573.0
   },
   {
-   "id": "3aae2db5ddd9b06f",
+   "id": "584b35c93a73b705",
    "store": "noon",
-   "title": "مطحنة قهوة 150 W CBM4 بني",
-   "url": "https://www.noon.com/egypt-ar/coffee-grinder-150-w-cbm4-brown/N38559861A/p/",
-   "price": 2497.0,
+   "title": "سخان مياه كهربائي أريستون، 50 لتر -",
+   "url": "https://www.noon.com/egypt-ar/vertical-electric-water-heater-with-titanshield-anti-corrosion-enamel-and-copper-heating-element-rubis-pro-50-v-eg-white/N70152388V/p/",
+   "price": 4199.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
-  },
-  {
-   "id": "290f986fb5999ddf",
-   "store": "noon",
-   "title": "مروحة عمودية بريفكس جامبو – 21 بوصة، 3 سرعات، تدفق هواء قوي، بدون ريموت، مثالية للمنزل والمكتب",
-   "url": "https://www.noon.com/egypt-ar/jumbo-stand-fan-sfj-210-21-inch-3-speed-settings-powerful-high-airflow-cooling-no-remote-ideal-for-home-office/Z1CC7A29876958E028557Z/p/",
-   "price": 2279.75,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
-  },
-  {
-   "id": "3eceb193d281567d",
-   "store": "noon",
-   "title": "قاطع زجاج عمودي متعدد الوظائف",
-   "url": "https://www.noon.com/egypt-ar/vertical-multifunctional-glass-cutter-400-w-gc400-black/N52788163A/p/",
-   "price": 2999.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
-  },
-  {
-   "id": "423132f744e51750",
-   "store": "noon",
-   "title": "دفاية غرف كهربائية من جروهي 2200 واط مع 4 مستويات تدفئة، متعددة الألوان - GFT2160PBX",
-   "url": "https://www.noon.com/egypt-ar/grouhy-2200w-electric-room-heater-with-4-heating-levels-multicolour-gft2160pbx/ZBD18DC2DD1AE6D0B82DBZ/p/",
-   "price": 999.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
-  },
-  {
-   "id": "affa3dae0e69cf4b",
-   "store": "noon",
-   "title": "قلاية هوائية XL - نافذة طهي شفافة، 13 طريقة طهي، 9 وظائف مسبقة، شاشة تعمل باللمس، تقنية الهواء السريع",
-   "url": "https://www.noon.com/egypt-ar/airfryer-xl-see-through-cooking-window-13-cooking-methods-9-preset-functions-touchscreen-rapid-air-technology-6-2-l-1700-w-na230-09-black/N70131429V/p/",
-   "price": 6109.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
-  },
-  {
-   "id": "e98098be49574ef4",
-   "store": "noon",
-   "title": "ماكينة تحضير قهوة باريستا بمضخة اسبريسو ديديكا من ديلونجي لتحضير امريكانو وكابتشينو ولاتيه وماكياتو واسبريسو EC685.M فضي 1.1 L 1450 W EC685.M متعدد الألوان",
-   "url": "https://www.noon.com/egypt-ar/dedica-coffee-machine-barista-pump-espresso-and-cappuccino-maker-ground-coffee-and-ese-pods-can-be-used-milk-frother-for-latte-macchiato-and-more-1-1-l-1450-w-ec685-m-silver-black/N18169158A/p/",
-   "price": 8200.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
-  },
-  {
-   "id": "d6b8946e898f9fda",
-   "store": "noon",
-   "title": "سخان مياه كهربائي ريلاكس، سعة 50 لتراً EWH RELAX 50L متعدد الألوان",
-   "url": "https://www.noon.com/egypt-ar/electric-water-heater-relax-50-liter-ewh-relax-50l-multicolour/N46494504A/p/",
-   "price": 3299.0,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 5500.0
   },
   {
    "id": "db97dd0ae7d0b4e1",
@@ -132,51 +95,104 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:18:59Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 8500.0
   },
   {
-   "id": "45763fe9250372ed",
-   "store": "jumia",
-   "title": "Arion مدفأة كوارتز ماكس برو 1600 واط - 50 هرتز، AR-301Q",
-   "url": "https://www.jumia.com.eg/ar/arion-max-pro-1600w-quartz-heater-instant-warmth-energy-efficient-model-ar-301q-133889728.html",
-   "price": 849.0,
+   "id": "c75ddcf82dcef618",
+   "store": "noon",
+   "title": "آلة إسبريسو إينيسيا",
+   "url": "https://www.noon.com/egypt-ar/inissia-espresso-machine-700-ml-nn-d40-eu-bk-ne5-black/N70203591V/p/",
+   "price": 6999.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 8999.0
   },
   {
-   "id": "b72a5efd873817fa",
-   "store": "jumia",
-   "title": "Arion غلاية أريون الكهربائية الزجاجية سعة 2.2 لتر، AR-1224",
-   "url": "https://www.jumia.com.eg/ar/arion-electric-glass-kettle-2.2l-ar-1224-133645424.html",
-   "price": 569.0,
+   "id": "847f0ccda9d0cd13",
+   "store": "noon",
+   "title": "آلة إسبريسو إينيسيا",
+   "url": "https://www.noon.com/egypt-ar/inissia-espresso-machine-700-ml-nn-c40-eu-re-ne5-red-black/N70203590V/p/",
+   "price": 6999.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 8999.0
   },
   {
-   "id": "e59830d61b41b82c",
-   "store": "jumia",
-   "title": "Arion مكواة بخار سيراميك من أريون، 3000 واط، AR-606",
-   "url": "https://www.jumia.com.eg/ar/arion-ceramic-steam-iron-3000w-ar-606-133633376.html",
-   "price": 1499.0,
+   "id": "8e41b995c9dd76b7",
+   "store": "noon",
+   "title": "ميكروويف 20 L 1200 W NGM-2002-B أسود",
+   "url": "https://www.noon.com/egypt-ar/microwave-20-l-1200-w-ngm-2002-b-black/N45962050A/p/",
+   "price": 3799.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 4850.0
   },
   {
-   "id": "b4816329cede469f",
-   "store": "jumia",
-   "title": "Arion خلاط يدوي 3×1- 900 واط موديل AR-3in1",
-   "url": "https://www.jumia.com.eg/ar/arion-hand-blender-31-900watt-model-ar-3in1-133889801.html",
-   "price": 1496.0,
+   "id": "4906e0d041891f4a",
+   "store": "noon",
+   "title": "قطاعة اكسترا ماستر تشوب بقوة 1000 واط سعة 1.5 لتر من مولينكس، لون أبيض/أسود - DJ4791EG 1000 W DJ4791EG",
+   "url": "https://www.noon.com/egypt-ar/masterchop-extra-chopper-1000-watt-1-5-liter-white-black-dj4791eg-1000-w-dj4791eg-multicolour/N70374231V/p/",
+   "price": 2549.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "old_price": 3199.0
+  },
+  {
+   "id": "7f1b848ac301f9bf",
+   "store": "jumia",
+   "title": "Aldora مرتبة سامبا - سوست متصلة - ارتفاع 23 سم - ضمان 7 سنوات",
+   "url": "https://www.jumia.com.eg/ar/aldora-samba-mattress-connected-springs-height-23-cm-7-year-warranty-134342830.html",
+   "price": 2980.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": null
+  },
+  {
+   "id": "85866d5321b8bf98",
+   "store": "jumia",
+   "title": "Aldora مرتبة رومبا - سوست متصلة - ارتفاع 25 سم - ضمان ٧ سنوات",
+   "url": "https://www.jumia.com.eg/ar/aldora-romba-mattress-connected-spring-height-25-cm-7-years-warranty-134342838.html",
+   "price": 3280.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": null
+  },
+  {
+   "id": "9e03f250c105357d",
+   "store": "jumia",
+   "title": "Aldora مرتبة سولو - سوست متصلة - ارتفاع 29 سم - ضمان ٧ سنوات",
+   "url": "https://www.jumia.com.eg/ar/aldora-solo-mattress-connected-spring-height-29-cm-7-years-warranty-134342833.html",
+   "price": 4165.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": null
+  },
+  {
+   "id": "47511151a87334ba",
+   "store": "jumia",
+   "title": "Aldora مرتبة ألدورا جولدي - سوست متصلة - ارتفاع 24 سم - ضمان ١٠ سنوات",
+   "url": "https://www.jumia.com.eg/ar/aldora-aldora-goldy-mattress-connected-spring-height-24-cm-10-years-warranty-134342832.html",
+   "price": 4175.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": null
   },
   {
    "id": "089366c07fc1ec4e",
@@ -187,139 +203,116 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": null
   },
   {
-   "id": "7301069c8ad58a4f",
+   "id": "149f4b1277c689be",
    "store": "jumia",
-   "title": "Arion مكواة بخار سيراميك من أريون، 2400 واط، AR-619",
-   "url": "https://www.jumia.com.eg/ar/arion-ceramic-steam-iron-2400w-ar-619-133633377.html",
-   "price": 1234.0,
+   "title": "Arion فرن ميكروويف أريون مع شواية، تحكم رقمي، سعة 30 لتر، قدرة 1520 واط، AR-MWD-30 S، أسود",
+   "url": "https://www.jumia.com.eg/ar/arion-microwave-oven-with-grill-digital-control-30-l1520-w-ar-mwd-30-s-black-135126436.html",
+   "price": 6799.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": null
   },
   {
-   "id": "6e34f572657e2ea5",
+   "id": "8f96c4ba261cf312",
    "store": "jumia",
-   "title": "Arion خلاط يدوي 1X1 - 900 واط، موديل AR- 1-IN-1",
-   "url": "https://www.jumia.com.eg/ar/arion-hand-blender-1x1-900w-model-ar-1-in-1-133890015.html",
-   "price": 1306.0,
+   "title": "Max Plast زجاجة مياه سعة 650 مل –زجاجة رياضية خالية مانعة للتسريب للرياضة والسفر والاستخدام اليومي",
+   "url": "https://www.jumia.com.eg/ar/max-plast-water-bottle-aqua-650ml-bpa-free-leakproof-portable-sports-bottle-134203805.html",
+   "price": 39.6,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": 200.0
   },
   {
-   "id": "0d2c29568060eebe",
+   "id": "bf0756b2379aa0c8",
    "store": "jumia",
-   "title": "Arion قلاية هوائية 1900 واط – 10 لتر، AR-9500AFDW",
-   "url": "https://www.jumia.com.eg/ar/arion-digital-air-fryer-xl-10l-1900w-high-power-multi-function-model-ar-9500afdw-133633379.html",
-   "price": 5449.0,
+   "title": "Marfy Touch طاولة مارفي تاتش القابلة للطي العملية",
+   "url": "https://www.jumia.com.eg/ar/practical-folding-desk-marfy-touch-mpg943761.html",
+   "price": 990.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": 4000.0
   },
   {
-   "id": "197b0ba6778f7f51",
+   "id": "1fb9f5cadab36b99",
    "store": "jumia",
-   "title": "Arion عجانة أريون برو 1500 وات – وعاء ستانلس 5 لتر – Planetary Mixing – أحمر/فضي",
-   "url": "https://www.jumia.com.eg/ar/arion-pro-stand-mixer-1500w-5l-stainless-steel-bowl-planetary-mixing-redsilver-134260002.html",
-   "price": 4349.0,
+   "title": "مغرفة طه أوفر مع مصفاة 2 في 1 متعددة الاستخدامات - قطعة واحدة",
+   "url": "https://www.jumia.com.eg/ar/taha-offer-ladle-with-strainer-2-in-1-multi-purpose-1-piece-generic-mpg3822359.html",
+   "price": 25.47,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": 100.0
   },
   {
-   "id": "685a7e6e8d62b977",
+   "id": "fb5262e4be595c60",
    "store": "jumia",
-   "title": "Arion فرن ميكروويف أريون مع شواية، تحكم رقمي، سعة 25 لتر، قدرة 1320 واط، AR-MWD-25 S، أسود",
-   "url": "https://www.jumia.com.eg/ar/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html",
-   "price": 5999.0,
+   "title": "Max Plast زجاجة ماء 600 مل – محكمة الإغلاق، قابلة للحمل لممارسة الرياضة والسفر",
+   "url": "https://www.jumia.com.eg/ar/max-plast-water-bottle-aqua-600ml-bpa-free-leakproof-portable-sports-bottle-134224553.html",
+   "price": 42.21,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": 150.0
   },
   {
-   "id": "669ef88110bdd816",
+   "id": "071a0b142232fa88",
    "store": "jumia",
-   "title": "Arion فرن كهربائي مزدوج الزجاج 50 لتر، AR-5200 PDG - 2000 واط",
-   "url": "https://www.jumia.com.eg/ar/arion-electric-double-glass-oven-50l-ar-5200-pdg-2000-w-133632644.html",
-   "price": 4999.0,
+   "title": "حامل سيليكون متعدد الاستخدام للبيتزا والمعكرونة والبشاميل والبيض-متعدد الالوان",
+   "url": "https://www.jumia.com.eg/ar/generic-use-silicone-carrier-for-pizza-pasta-bechamel-and-eggs-multicolor-75128047.html",
+   "price": 43.98,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": 119.97
   },
   {
-   "id": "345e8857e514aec1",
+   "id": "85f4419fc254cc81",
    "store": "jumia",
-   "title": "Arion مروحة حديد فانتوم عمودية من اريون، 18 بوصة FS-1810، اسود، عدد المنافذ: 5",
-   "url": "https://www.jumia.com.eg/ar/arion-arion.-phantom-stand-fan-18-inch-fs-1810-black-45-wat-134793454.html",
-   "price": 1450.0,
+   "title": "رف أحذية، 90 × 32 × 60 سم - أسود وأبيض",
+   "url": "https://www.jumia.com.eg/ar/generic-shoe-rack-90-32-60-cm-black-white-133860705.html",
+   "price": 1310.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:31:03Z",
+   "old_price": 3000.0
   },
   {
-   "id": "a64fe19c3b7f6fef",
+   "id": "9d1eae621d024ed8",
    "store": "carrefour",
-   "title": "بابايا مناديل ناعمة للوجه - 4 طبقات - 500 منديل - 6 قطع",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/facial-tissues/papia-facial-tissue-rmdn-4ply-500x6/p/627480",
-   "price": 174.99,
+   "title": "مود هاواي شاور جل - 750 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/shower-gel-beauty/mood-hawaii-shower-gel-750ml/p/582882",
+   "price": 89.99,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 129.99
   },
   {
-   "id": "2a2925234b06d32d",
+   "id": "ef90391044d4c7e4",
    "store": "carrefour",
-   "title": "بابيا مناديل فاخرة - 3 طبقات - 500 منديل - 6 عبوات",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/facial-tissues/papia-facial-bamboo-3ply-500-6/p/608114",
-   "price": 174.99,
+   "title": "مود سانتوريني شاور جل - 750 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/shower-gel-beauty/mood-santorini-shower-gel-750ml/p/582883",
+   "price": 89.99,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
-  },
-  {
-   "id": "de9be639d5d468ca",
-   "store": "carrefour",
-   "title": "فوط صحية يومية معطرة فريش دايز برائحة تدوم طويلاً - 72 فوطة",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/daily-pads/freshdays-long-scn-sngl-72x6/p/678229",
-   "price": 159.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
-  },
-  {
-   "id": "fd721f0700b3374f",
-   "store": "carrefour",
-   "title": "مسحوق غسيل اريال اوتوماتيك بلمسة داوني - 10 كجم",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/automatic-powder-detergent/ariel-automatictouch-of-downy10k/p/691468",
-   "price": 629.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
-  },
-  {
-   "id": "83c9d7c6274360b7",
-   "store": "carrefour",
-   "title": "فوط صحية يومية فريش دايز - ٧٢ قطعة",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/daily-pads/fresh-days-normal-single72p/p/688641",
-   "price": 159.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 129.99
   },
   {
    "id": "0cc7ee37b81f8fc3",
@@ -330,29 +323,56 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 49.99
   },
   {
-   "id": "175ccaab1c4a9821",
+   "id": "fd721f0700b3374f",
    "store": "carrefour",
-   "title": "فوط صحية مولبد طويلة اكسترا هايجين - 18 قطعة - عبوة من 3 قطع",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/woman-pads/molped-e-hygiene-l-14-2-3-bundle/p/666203",
-   "price": 119.99,
+   "title": "مسحوق غسيل اريال اوتوماتيك بلمسة داوني - 10 كجم",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/automatic-powder-detergent/ariel-automatictouch-of-downy10k/p/691468",
+   "price": 629.99,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 853.5
   },
   {
-   "id": "1502f95da02e1560",
+   "id": "e74a3afdb03bc922",
    "store": "carrefour",
-   "title": "حفاضات مولفيكس - مقاس 6 كبير جدًا 15+ كجم - 64 حفاضة",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/baby-diapers/molfix-diapers-xl-s6-64d/p/532379",
-   "price": 474.99,
+   "title": "جليسوليد لوشن الجسم للبشرة الحساسة - 500 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/body-lotion-creams/glysolid-lotion-500-ml-senstive/p/590930",
+   "price": 229.99,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 281.99
+  },
+  {
+   "id": "fa5da21113f812cc",
+   "store": "carrefour",
+   "title": "جليسوليد لوشن الجسم بالمسك للبشرة الجافة والعادية - 500 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/body-lotion-creams/glysolid-lotion-500-ml-musk/p/590931",
+   "price": 229.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 281.99
+  },
+  {
+   "id": "53028bda4680b52f",
+   "store": "carrefour",
+   "title": "بامبرز حفاضات - مقاس 4 - 80 حفاضة",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/baby-pants/pampers-diapers-pants-4-80d/p/603015",
+   "price": 449.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 549.99
   },
   {
    "id": "59d6f924b135d3ef",
@@ -363,18 +383,32 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 213.5
   },
   {
-   "id": "d08433987d04856e",
+   "id": "ed8115c6f25e1aad",
    "store": "carrefour",
-   "title": "حفاضات مولفيكس بانتس اكسترا لارج - مقاس 6 - 60 قطعة",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/baby-pants/molfix-ch-pants-e-large-60/p/661890",
+   "title": "سبلاش الجسم مود ورم فانيليا - 220 مل",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/body-splash/mood-warm-vanilla-body-splash-220ml/p/647907",
+   "price": 199.99,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 353.5
+  },
+  {
+   "id": "c133ec66474eb2c0",
+   "store": "carrefour",
+   "title": "مولفيكس حفاضات اطفال - عبوة ميجا - جونيور مقاس 5 - 70 حفاضة",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/baby-diapers/molfix-s5-diaper-junior-70-mega/p/617382",
    "price": 474.99,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 757.99
   },
   {
    "id": "22d8e723b336b2e5",
@@ -385,150 +419,164 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 744.5
   },
   {
-   "id": "8f6457d779278d1a",
+   "id": "de9be639d5d468ca",
    "store": "carrefour",
-   "title": "فوط صحية مولبد اكس لارج اكسترا حماية مضادة للبكتيريا - 16 قطعة - عبوة من 3 قطع",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/woman-pads/molped-e-hygiene-xl-12-2-3-bundle/p/666204",
-   "price": 119.99,
+   "title": "فوط صحية يومية معطرة فريش دايز برائحة تدوم طويلاً - 72 فوطة",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/daily-pads/freshdays-long-scn-sngl-72x6/p/678229",
+   "price": 159.99,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:10Z"
+   "checked_at": "2026-12-30T07:31:06Z",
+   "old_price": 249.99
   },
   {
-   "id": "300f2dee668fb8ef",
+   "id": "065698d775d0f140",
    "store": "raya",
-   "title": "MediaTech Normal & Cold Water Dispenser, 2 Taps, Grey - MT-WD2530S",
-   "url": "https://www.rayashop.com/ar/mediatech-normal-cold-water-dispenser-2-taps-grey-mt-wd2530s-3",
-   "price": 5999.0,
+   "title": "Male Stereo Plug to 3 RCA Male Plug Audio Video Cable - Black",
+   "url": "https://www.rayashop.com/ar/male-stereo-plug-3-rca-male-plug-audio-video-cable-black843",
+   "price": 81.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 285.0
   },
   {
-   "id": "14efc389ad0a7bfb",
+   "id": "84b14cbfb20b607f",
    "store": "raya",
-   "title": "MediaTech Desktop Hot, Cold & Normal Water Dispenser, 3 Taps, Black - MT-WD2535D",
-   "url": "https://www.rayashop.com/ar/mediatech-desktop-hot-cold-normal-water-dispenser-3-taps-black-mt-wd2535d-2",
-   "price": 5499.0,
+   "title": "UNISTAR Cup LED Spot Lamp, 6 Watt, Warm Light - White",
+   "url": "https://www.rayashop.com/ar/unistar-cup-led-spot-lamp-6-watt-warm-light-white-1440913-fishawmosmar",
+   "price": 87.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 291.0
   },
   {
-   "id": "245ae91110ec40e7",
+   "id": "851eaa96388660a5",
    "store": "raya",
-   "title": "MediaTech Desktop Hot, Cold & Normal Water Dispenser, 3 Taps, Silver - MT-WD2529D",
-   "url": "https://www.rayashop.com/ar/mediatech-desktop-hot-cold-normal-water-dispenser-3-taps-silver-mt-wd2529d-1",
-   "price": 5499.0,
+   "title": "UNISTAR Cup LED Spot Lamp, 6 Watt, White Light - White",
+   "url": "https://www.rayashop.com/ar/unistar-cup-led-spot-lamp-6-watt-white-light-white-6178695286444-fishawmosmar",
+   "price": 87.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 291.0
   },
   {
-   "id": "38ff4c9c9875cd8f",
+   "id": "b64ff1feeae6407e",
    "store": "raya",
-   "title": "MediaTech Hot, Cold & Normal Water Dispenser with Cabinet, 3 Taps, Black - MT-WD2587R",
-   "url": "https://www.rayashop.com/ar/mediatech-hot-cold-normal-water-dispenser-with-cabinet-3-taps-black-mt-wd2587r-6223004636882-dream2000-0a90b0fb-92177edb",
-   "price": 6999.0,
+   "title": "Brown Hills Medium Roast Blend Turkish Coffee - 100 g",
+   "url": "https://www.rayashop.com/ar/brown-hills-medium-roast-blend-turkish-coffee-100-g-tc337-fengany",
+   "price": 90.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 292.0
   },
   {
-   "id": "88fc93dc3e115e5d",
+   "id": "ca1e25537790418c",
    "store": "raya",
-   "title": "MediaTech Hot, Cold & Normal Water Dispenser With Cabinet, 3 Taps, Black - MT-WD2533C",
-   "url": "https://www.rayashop.com/ar/mediatech-hot-cold-normal-water-dispenser-with-cabinet-3-taps-black-mt-wd2533c-mt-wd2533c-black-nidc-mt-wd2533c-6e40c865",
-   "price": 6499.0,
+   "title": "Armor Screen Nano Glass Anti Broken For Huawei Y5P",
+   "url": "https://www.rayashop.com/ar/armor-screen-nano-glass-anti-broken-for-huawei-y5p",
+   "price": 96.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 300.0
   },
   {
-   "id": "19ba2ca411497d19",
+   "id": "ddbad13a54bd08c3",
    "store": "raya",
-   "title": "MediaTech Sandwich Maker, 700 Watt, Black - MT-SM209",
-   "url": "https://www.rayashop.com/ar/mediatech-sandwich-maker-700-watt-black-mt-sm209-1-756961f0",
-   "price": 1250.0,
+   "title": "Tora Bika Cappuccino Instant Coffee, 125 g - 5 Sachets",
+   "url": "https://www.rayashop.com/ar/tora-bika-cappuccino-instant-coffee-125-g-5-sachets-ic239-fengany",
+   "price": 95.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 292.0
   },
   {
-   "id": "ed542a8e92fe3c0c",
+   "id": "a327ec45928bc18e",
    "store": "raya",
-   "title": "MediaTech Stainless Steel Electric Kettle, 1.7 Liter, 2200 Watt, Stainless Steel - MT-KS400",
-   "url": "https://www.rayashop.com/ar/mediatech-stainless-steel-electric-kettle-17-liter-2200-watt-stainless-steel-mt-ks400-4-mt-ks400-8d399874",
-   "price": 1799.0,
+   "title": "Sniper Tv Wall Mount For 43 Inch",
+   "url": "https://www.rayashop.com/ar/sniper-lcd-wall-mount-up-to-43-inch",
+   "price": 49.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 137.0
   },
   {
-   "id": "98e53db65fd98b17",
+   "id": "de8fdf0a6363e1b5",
    "store": "raya",
-   "title": "MediaTech Glass Electric Kettle, 1.7 Liter, 1850-2200 Watt, Black - MT-KP800",
-   "url": "https://www.rayashop.com/ar/mediatech-glass-electric-kettle-17-liter-1850-2200-watt-black-mt-kp800-1-68e989f4",
-   "price": 1499.0,
+   "title": "FOX TV Wall Mount, 26-55 Inch - FM 02",
+   "url": "https://www.rayashop.com/ar/fox-tv-wall-mount-26-55-inch-fm-02-fm-02",
+   "price": 49.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 137.0
   },
   {
-   "id": "79d013141ed02fb0",
+   "id": "7aeb44fe214c7e43",
    "store": "raya",
-   "title": "MediaTech Digital Touch Stainless Steel Electric Kettle, 1.7 Liter, 2200 Watt, Black - MT-KDS001",
-   "url": "https://www.rayashop.com/ar/mediatech-digital-touch-stainless-steel-electric-kettle-17-liter-2200-watt-black-mt-kds001-1-1f30a8fa",
-   "price": 2299.0,
+   "title": "Schneider Electric, Unica, 1 S.O. 2P, EU/US, 1M, Ivory",
+   "url": "https://www.rayashop.com/ar/schneider-electric-unica-1-so-2p-euus-1m-ivory-79",
+   "price": 85.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 221.0
   },
   {
-   "id": "d0b3a69e90e4e47c",
+   "id": "a1359c3def9c4572",
    "store": "raya",
-   "title": "MediaTech Kettle, 1.7 Liter, 2200 Watt, White - MT-K199",
-   "url": "https://www.rayashop.com/ar/mediatech-kettle-17-liter-2200-watt-white-mt-k199-9874-66f9a297",
-   "price": 699.0,
+   "title": "Schneider Electric Unica Cable Outlet, 16 A, 1M, White",
+   "url": "https://www.rayashop.com/ar/schneider-electric-unica-cable-outlet-16-a-1m-white",
+   "price": 95.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 247.0
   },
   {
-   "id": "e9998b28b0276f91",
+   "id": "2913417275400e46",
    "store": "raya",
-   "title": "MediaTech Turbo Mix Hand Blender, 700ml, 500 Watt, White - MT-HB26",
-   "url": "https://www.rayashop.com/ar/mediatech-turbo-mix-hand-blender-700ml-500-watt-white-mt-hb26-1-2c977f2b",
-   "price": 999.0,
+   "title": "Schneider Electric Unica Basic, Cover Frame, 2 gangs, H71, White/White",
+   "url": "https://www.rayashop.com/ar/schneider-electric-unica-basic-cover-frame-2-gangs-h71-whitewhite",
+   "price": 83.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 212.0
   },
   {
-   "id": "f4d13b9469c2b63b",
+   "id": "c834d4844389366c",
    "store": "raya",
-   "title": "MediaTech 5-In-1 Stainless Steel Hand Blender With Chopper, 700 Watt - MT-HB14",
-   "url": "https://www.rayashop.com/ar/mediatech-5-in-1-stainless-steel-hand-blender-with-chopper-700-watt-mt-hb14-24439-3a2ed7a3",
-   "price": 1499.0,
+   "title": "Schneider Electric Unica, Quadro, Cover Frame, 1 Module, White",
+   "url": "https://www.rayashop.com/ar/schneider-electric-unica-quadro-cover-frame-1-module-white-72",
+   "price": 47.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-30T07:19:11Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "old_price": 120.0
   }
  ],
  "stores": [
@@ -538,9 +586,9 @@
    "ok": false,
    "http": 503,
    "items": 0,
-   "note": "اتفتحت 3385 بايت لكن مفيش منتجات مستخرجة",
-   "checked_at": "2026-12-30T07:18:57Z",
-   "started_at": "2026-12-30T07:18:50Z"
+   "note": "المتجر مرجعش رد",
+   "checked_at": "2026-12-30T07:30:55Z",
+   "started_at": "2026-12-30T07:30:28Z"
   },
   {
    "store": "noon",
@@ -549,8 +597,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T07:18:59Z",
-   "started_at": "2026-12-30T07:18:57Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "started_at": "2026-12-30T07:30:55Z"
   },
   {
    "store": "jumia",
@@ -559,8 +607,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T07:19:09Z",
-   "started_at": "2026-12-30T07:18:59Z"
+   "checked_at": "2026-12-30T07:31:03Z",
+   "started_at": "2026-12-30T07:30:56Z"
   },
   {
    "store": "carrefour",
@@ -569,8 +617,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T07:19:10Z",
-   "started_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:31:06Z",
+   "started_at": "2026-12-30T07:31:03Z"
   },
   {
    "store": "raya",
@@ -579,8 +627,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T07:19:11Z",
-   "started_at": "2026-12-30T07:19:10Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "started_at": "2026-12-30T07:31:06Z"
   }
  ],
  "stores_ok": 4,

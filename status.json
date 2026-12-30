@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T07:19:11Z",
+ "updated_at": "2026-12-30T07:31:07Z",
  "schema": 1,
  "stores": [
   {
@@ -8,9 +8,9 @@
    "ok": false,
    "http": 503,
    "items": 0,
-   "note": "اتفتحت 3385 بايت لكن مفيش منتجات مستخرجة",
-   "checked_at": "2026-12-30T07:18:57Z",
-   "started_at": "2026-12-30T07:18:50Z"
+   "note": "المتجر مرجعش رد",
+   "checked_at": "2026-12-30T07:30:55Z",
+   "started_at": "2026-12-30T07:30:28Z"
   },
   {
    "store": "noon",
@@ -19,8 +19,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T07:18:59Z",
-   "started_at": "2026-12-30T07:18:57Z"
+   "checked_at": "2026-12-30T07:30:56Z",
+   "started_at": "2026-12-30T07:30:55Z"
   },
   {
    "store": "jumia",
@@ -29,8 +29,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T07:19:09Z",
-   "started_at": "2026-12-30T07:18:59Z"
+   "checked_at": "2026-12-30T07:31:03Z",
+   "started_at": "2026-12-30T07:30:56Z"
   },
   {
    "store": "carrefour",
@@ -39,8 +39,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T07:19:10Z",
-   "started_at": "2026-12-30T07:19:09Z"
+   "checked_at": "2026-12-30T07:31:06Z",
+   "started_at": "2026-12-30T07:31:03Z"
   },
   {
    "store": "raya",
@@ -49,8 +49,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-30T07:19:11Z",
-   "started_at": "2026-12-30T07:19:10Z"
+   "checked_at": "2026-12-30T07:31:07Z",
+   "started_at": "2026-12-30T07:31:06Z"
   }
  ]
 }
