@@ -311,6 +311,63 @@ def select(items, cap):
     return out
 
 
+
+STATE_FILE = "state.json"
+DROP_CAP = 20
+
+
+def load_state():
+    try:
+        with open(STATE_FILE, encoding="utf-8") as f:
+            return json.load(f).get("items", {})
+    except Exception:
+        return {}
+
+
+def find_drops(pool, prev):
+    """الخصم الحقيقي: نفس المنتج بنفس الـid، إحنا شفناه بسعر، وبعدين شفناه أرخص.
+    مش بنقارن بسعر المتجر المشطوب، ولا بنعتبر اختفاء منتج وظهور غيره خصم."""
+    drops, seen = [], set()
+    for it in pool:
+        old = prev.get(it["id"])
+        if not old or it["id"] in seen:
+            continue
+        try:
+            before = float(old["price"])
+        except Exception:
+            continue
+        if before > it["price"] > 0:
+            d = dict(it)
+            d["prev_price"] = round(before, 2)
+            d["prev_seen_at"] = old.get("seen_at", "")
+            drops.append(d)
+            seen.add(it["id"])
+    drops.sort(key=lambda d: (-(d["prev_price"] - d["price"]) / d["prev_price"],
+                              d["prev_seen_at"]), reverse=False)
+    return drops[:DROP_CAP]
+
+
+def update_state(prev, pool):
+    keep = dict(prev)
+    cutoff = time.time() - 14 * 86400
+    for it in pool:
+        keep[it["id"]] = {"price": it["price"], "seen_at": it["checked_at"]}
+    # تنضيف: نشيل اللي مشفناهوش من ١٤ يوم، وبحد أقصى ٣٠٠٠ مدخل
+    pruned = {}
+    for k, v in keep.items():
+        try:
+            ts = datetime.strptime(v["seen_at"], "%Y-%m-%dT%H:%M:%SZ").replace(
+                tzinfo=timezone.utc).timestamp()
+        except Exception:
+            ts = time.time()
+        if ts >= cutoff:
+            pruned[k] = v
+    if len(pruned) > 3000:
+        newest = sorted(pruned.items(), key=lambda kv: kv[1]["seen_at"], reverse=True)[:3000]
+        pruned = dict(newest)
+    return pruned
+
+
 # ---------- main ----------
 
 def check_store(s):
@@ -372,6 +429,7 @@ def check_store(s):
                     items, status, text = more, st2, t2
 
     total = len(items)
+    pool = items
     items = select(items, PER_STORE_CAP)
     ok = status == 200 and len(items) > 0
     note = note_for(status, items)
@@ -384,18 +442,19 @@ def check_store(s):
         "note": note,
         "checked_at": now(),
         "started_at": started,
-    }, items
+    }, items, pool
 
 
 def main():
-    products, stores = [], []
+    products, stores, pools = [], [], []
     for s in STORES:
         try:
-            st, items = check_store(s)
+            st, items, pool = check_store(s)
+            pools.extend(pool)
         except Exception as e:  # noqa: BLE001
             st, items = {"store": s["id"], "name": s["name"], "ok": False,
                          "http": 0, "items": 0,
-                         "note": "%s: %s" % (type(e).__name__, e),
+                         "note": "حصل خطأ في الفحص",
                          "checked_at": now()}, []
         stores.append(st)
         products.extend(items)
@@ -405,6 +464,13 @@ def main():
     status = {"updated_at": now(), "schema": 1, "stores": stores}
     with open("status.json", "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=1)
+
+    prev_state = load_state()
+    drops = find_drops(pools, prev_state)
+    with open(STATE_FILE, "w", encoding="utf-8") as f:
+        json.dump({"updated_at": now(), "items": update_state(prev_state, pools)},
+                  f, ensure_ascii=False)
+    print("خصومات اتأكدنا منها: %d" % len(drops))
 
     ok_stores = [s for s in stores if s["ok"]]
     if not products:
@@ -416,6 +482,7 @@ def main():
         "updated_at": now(),
         "schema": 1,
         "products": products,
+        "drops": drops,
         "stores": stores,
         "stores_ok": len(ok_stores),
         "stores_total": len(stores),
