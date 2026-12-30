@@ -25,5 +25,7 @@ jobs:
             echo "مفيش تغيير في الملفات"
           else
             git commit -m "تحديث العروض"
+            # لو دورة تانية كتبت قبلي، أعمل rebase قبل الدفع
+            git pull --rebase --autostash origin main || true
             git push
           fi
