@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T01:48:54Z",
+ "updated_at": "2026-12-31T08:46:48Z",
  "schema": 1,
  "products": [
   {
@@ -11,7 +11,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
@@ -23,7 +23,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
@@ -35,7 +35,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
@@ -47,7 +47,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
@@ -59,7 +59,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
@@ -71,7 +71,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
@@ -83,7 +83,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
@@ -95,7 +95,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
@@ -107,7 +107,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
@@ -119,7 +119,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
@@ -131,7 +131,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
@@ -143,308 +143,296 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:40Z",
+   "checked_at": "2026-12-31T08:46:40Z",
    "old_price": null
   },
   {
-   "id": "3791c01296200dbd",
+   "id": "8a621a58d271e3ae",
    "store": "noon",
-   "title": "دفاية 4شمعه معدنية 2000 واط من زادا - ZQH-175",
-   "url": "https://www.noon.com/egypt-ar/zada-2000w-4-bulb-metal-heater-zqh-175/Z87DBE56C5A9B07807A77Z/p/",
-   "price": 799.0,
+   "title": "ميزان ذكي S200، ميزان حمام رقمي مع بلوتوث، سعة 150 كجم، رمادي داكن",
+   "url": "https://www.noon.com/egypt-ar/smart-scale-s200-digital-bathroom-scale-with-bluetooth-150kg-capacity-dark-grey-mjtzc02ym-dark-grey/N70183462V/p/",
+   "price": 899.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 2000.0
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 1399.0
   },
   {
-   "id": "a78c35d0b1a79111",
+   "id": "1ccaecb396cfd1e6",
    "store": "noon",
-   "title": "Steam iron 2000WATT with ceramic soleplate PI-2000W-BB Italian Components baby blue 0.5 L 2000 W PI-2000W-BB Multicolour",
-   "url": "https://www.noon.com/egypt-ar/steam-iron-2000watt-with-ceramic-soleplate-pi-2000w-bb-italian-components-baby-blue-0-5-l-2000-w-pi-2000w-bb-multicolour/N70396174V/p/",
-   "price": 742.0,
+   "title": "بوتجاز غاز يونيفرسال سوبر كلاس بلس، 5 شعلة، 90 سم، ستانلس ستيل - 2905F-7PD",
+   "url": "https://www.noon.com/egypt-ar/universal-super-class-plus-gas-cooker-5-burners-90-cm-stainless-steel-2905f-7pd/ZAA275651D4A79B3BE1C5Z/p/",
+   "price": 11900.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 1499.0
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 18500.0
   },
   {
-   "id": "5f42028945466164",
+   "id": "32b664af5307a2f7",
    "store": "noon",
-   "title": "خلاط يدوي 3 في 1 من OPTIX، بقوة 1200 واط مع عمود ستانلس ستيل، مضرب خفق وكوب قياس 800 مل",
-   "url": "https://www.noon.com/egypt-ar/optix-3-in-1-hand-blender-1200w-immersion-stick-with-stainless-steel-shaft-whisk-800ml-beaker/ZB3C4291CC32D58914E03Z/p/",
-   "price": 999.0,
+   "title": "غلاية كهربائية ستانلس ستيل براون، 1.7 لتر، 2200 واط، أبيض 1.7 L 2200 W WK 1500 WH",
+   "url": "https://www.noon.com/egypt-ar/braun-stainless-steel-electric-kettle-1-7-liter-2200-watt-white-1-7-l-2200-w-wk-1500-wh-white/N72566328V/p/",
+   "price": 2429.43,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 1920.0
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 3760.0
   },
   {
-   "id": "6117ede22e9bd11c",
+   "id": "aa7fcd7403853f9b",
    "store": "noon",
-   "title": "سخان كهربائي 4 شمعات",
-   "url": "https://www.noon.com/egypt-ar/electric-heater-4-candels-2000-w-ak-2960-black/N70135695V/p/",
-   "price": 648.0,
+   "title": "محضر طعام قوي 3 في 1 سعة 6.3 لتر - خلاط ومفرمة لحم ومزيج - محضر طعام - 1500 وات, فضي - SP-PKM1900S",
+   "url": "https://www.noon.com/egypt-ar/swiss-pro-powerful-3-in-1-food-processor-6-3l-blender-meat-grinder-mix-food-processor-silver-1500w-sp-pkm1900s/ZBA086865E9FC6EA9B8A6Z/p/",
+   "price": 6499.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 1200.0
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 9999.0
   },
   {
-   "id": "2edef5dd175f016b",
+   "id": "471c80216b8a5efd",
    "store": "noon",
-   "title": "دفاية زيت 7ريشه معدن لون اسود 1200واط من جاك",
-   "url": "https://www.noon.com/egypt-ar/oil-heater-7-metal-fins-black-1200-watts-from-jac/Z8E06F054E4C1A19C71F9Z/p/",
-   "price": 4150.0,
+   "title": "محضر طعام قوي 3 في 1 سعة 6.3 لتر - خلاط ومفرمة لحم ومزيج - محضر طعام - أسود - 1900 وات",
+   "url": "https://www.noon.com/egypt-ar/swiss-pro-powerful-3-in-1-food-processor-6-3l-blender-meat-grinder-mix-food-processor-black-1900w/ZA9ADB28AACAE78CACB06Z/p/",
+   "price": 6499.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 7500.0
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 9999.0
   },
   {
-   "id": "78ebd5d8a890fbc0",
+   "id": "0d1527092ddcacaa",
    "store": "noon",
-   "title": "نسبريسو لاتيسيما وان F121 ماكينة تحضير القهوة بالكبسولات، مع تقنية رغوة الحليب الأوتوماتيكية المدمجة للكابتشينو واللاتيه، 1 لتر، ضغط 19 بار، أسود 1 L 1450 W F12",
-   "url": "https://www.noon.com/egypt-ar/lattissima-one-f121-espresso-capsule-coffee-machine-automatic-milk-system-for-cappuccino-and-latte-19-bar-pressure-1-l-1450-w-f121-me-bk-ne-f121-eu-bk-ne-black/N53435391A/p/",
-   "price": 13999.0,
+   "title": "قلاية هوائية بلاك + ديكر 8 لتر، 1700 واط، تحكم لمسي رقمي، سلة مستطيلة واسعة، 7 وظائف مسبقة، تقنية الحمل الهوائي السريع، درجة حرارة قابلة للتعديل، طهي بدون دخان،",
+   "url": "https://www.noon.com/egypt-ar/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/",
+   "price": 5299.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 24999.0
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 7999.0
   },
   {
-   "id": "0443d9ec8d033b3c",
+   "id": "5a7265de5ab75fb8",
    "store": "noon",
-   "title": "دفاية كهرباء تاور سيراميك ميديا تك ، اسود - MT-TCH010",
-   "url": "https://www.noon.com/egypt-ar/midea-tech-ceramic-tower-electric-heater-black-mt-tch010/ZEEEA99FC10C591479FB7Z/p/",
-   "price": 3999.0,
+   "title": "خلاط زجاجي وأداة تحضير السموذي مع مطحنة، وقطاعة، وخاصية تكسير الثلج 2 L 1000 W BLM45.720SS فضيّ / صافي / أسود",
+   "url": "https://www.noon.com/egypt-ar/glass-jar-blender-with-grinder-and-chopper-mills-2-l-1000-w-blm45-720ss-silver-clear-black/N41645928A/p/",
+   "price": 3329.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 7000.0
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 4999.0
   },
   {
-   "id": "6a22d63dd7b24097",
+   "id": "b6299dfd80bc1020",
    "store": "noon",
-   "title": "قلاية هوائية اوبتكس 6 لتر 1400 واط بشاشة لمس رقمية ضمان 24 شهر",
-   "url": "https://www.noon.com/egypt-ar/optix-6-liters-1400w-digital-touch-screen-air-fryer-24-months-warranty/Z4B6E1A260B37657706E2Z/p/",
-   "price": 2700.0,
+   "title": "مكواة بخار بقاعدة سيراميك (طراز PI-2200W)، خزان سعة 350 مل، مكونات إيطالية، لون أزرق. 0.1 L 2200 W PI-2200W",
+   "url": "https://www.noon.com/egypt-ar/steam-iron-with-ceramic-soleplate-pi-2200w-350l-tank-italian-components-blue-0-1-l-2200-w-pi-2200w-blue/N70408372V/p/",
+   "price": 939.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 4700.0
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 1399.0
   },
   {
-   "id": "bca693283f517ff2",
+   "id": "6b1bafbafbde0e79",
    "store": "noon",
-   "title": "فرن بخاري – ستانلس ستيل 304، طهي بخاري سريع، 10 برامج طهي ذكية (قلي هوائي، خبز، شواء، بخار والمزيد)، تقنية تسخين ثلاثية الأبعاد، سهل التنظيف، ضمان لمدة سنتين",
-   "url": "https://www.noon.com/egypt-ar/steam-oven-stainless-steel-304-10-cooking-programs-with-air-fry-and-3d-heating-technology-24-l-2200-w-nc-st330k-black/N70221581V/p/",
-   "price": 13498.95,
+   "title": "Family Glass Kettle 2L PK-1000 2200W Italian Components Black 2 L 2200 W PK-1000 Multicolour",
+   "url": "https://www.noon.com/egypt-ar/family-glass-kettle-2l-pk-1000-2200w-italian-components-black-2-l-2200-w-pk-1000-multicolour/N70396166V/p/",
+   "price": 680.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 22184.21
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 999.0
   },
   {
-   "id": "fd4de447b1428b29",
+   "id": "509fa08bca0afd6d",
    "store": "noon",
-   "title": "خلاط يدوي - مجموعة -1000 واط - HB111038A",
-   "url": "https://www.noon.com/egypt-ar/hand-blender-set-1000w-hb111038a/Z19915B9328E27D056C4BZ/p/",
-   "price": 1950.0,
+   "title": "غلاية مياه 1.8 لتر لوما بيلا LB-59020",
+   "url": "https://www.noon.com/egypt-ar/luma-bella-lb-59020-1-8-liter-water-kettle/ZF9AA263C21E2157698BFZ/p/",
+   "price": 690.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 3200.0
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 999.0
   },
   {
-   "id": "f3c644e8eb409742",
+   "id": "b5e078191b896d4a",
    "store": "noon",
-   "title": "غلاية كهربائية من الستانلس ستيل طراز ‎Zjm01.A0Bk‎ 1.7 L 2200 W ZJM01 / ZJM01.A0BK فضي",
-   "url": "https://www.noon.com/egypt-ar/stainless-steel-electric-kettle-1-7-l-2200-w-zjm01-zjm01-a0bk-silver/N51308932A/p/",
-   "price": 1554.0,
+   "title": "ميكروويف طراز Ngm-2002 20 L 1200 W MW20-JA11A فضي/أسود",
+   "url": "https://www.noon.com/egypt-ar/microwave-20-l-1200-w-mw20-ja11a-black/N46938459A/p/",
+   "price": 3799.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 2499.0
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 5500.0
   },
   {
-   "id": "494c63c1e7ba7c89",
+   "id": "82b16d3fdfc2181b",
    "store": "noon",
-   "title": "جران لاتيسيما ماكينة تحضير الإسبريسو 1.3 L 1450 W F541-ME-BK-NE / F541-EU-BK-NE أسود",
-   "url": "https://www.noon.com/egypt-ar/gran-lattissima-espresso-coffee-machine-1-3-l-1450-w-f541-me-bk-ne-f541-eu-bk-ne-black/N70033861V/p/",
-   "price": 19999.0,
+   "title": "ميزان ذكي S200، ميزان حمام رقمي مع بلوتوث، سعة 150 كجم، أبيض",
+   "url": "https://www.noon.com/egypt-ar/smart-scale-s200-digital-bathroom-scale-150-kg-with-bluetooth-mjtzc02ym-white/N70185585V/p/",
+   "price": 899.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:42Z",
-   "old_price": 31999.0
+   "checked_at": "2026-12-31T08:46:41Z",
+   "old_price": 1300.0
   },
   {
-   "id": "e59830d61b41b82c",
+   "id": "e28b327e478ec15f",
    "store": "jumia",
-   "title": "Arion مكواة بخار سيراميك من أريون، 3000 واط، AR-606",
-   "url": "https://www.jumia.com.eg/ar/arion-ceramic-steam-iron-3000w-ar-606-133633376.html",
-   "price": 1499.0,
+   "title": "Al Watanya منظم ثلاجة الوطنية - 2 قطعة",
+   "url": "https://www.jumia.com.eg/ar/refrigerator-organizer-2-pieces-al-watanya-mpg726959.html",
+   "price": 167.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 1859.0
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 180.0
   },
   {
-   "id": "6d34af7f92db1946",
+   "id": "07457781f21bc01b",
    "store": "jumia",
-   "title": "حامي مرتبة فاخر مقاوم للماء - حماية ضد السوائل - نوم مريح وصامت",
-   "url": "https://www.jumia.com.eg/ar/generic-waterproof-mattress-protector-protection-against-liquids-comfortable-and-quiet-sleep-134515980.html",
-   "price": 323.1,
+   "title": "INtex CURTAINS HOUSE ستائر كتان طبيعية لغرف النوم و المعيشة- حلقات معدن - قطعة واحدة - بيچ",
+   "url": "https://www.jumia.com.eg/ar/intex-curtains-house-natural-linen-curtains-for-bedroom-grommet-thick-linen-semi-sheer-drapes-light-filtering-privacy-window-treatments-curtains-for-living-room-39620245.html",
+   "price": 516.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 400.0
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 555.0
   },
   {
-   "id": "5cb9607b5b47b2e3",
+   "id": "7301069c8ad58a4f",
    "store": "jumia",
-   "title": "Sarcomisr كرسي مكتب طبي من ساركوميسر مانجر - شبكة سوداء",
-   "url": "https://www.jumia.com.eg/ar/sarcomisr-manager-medical-office-chair-black-mesh-134552217.html",
-   "price": 1565.1,
+   "title": "Arion مكواة بخار سيراميك من أريون، 2400 واط، AR-619",
+   "url": "https://www.jumia.com.eg/ar/arion-ceramic-steam-iron-2400w-ar-619-133633377.html",
+   "price": 1234.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 1932.23
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 1319.0
   },
   {
-   "id": "8b17a889f1fcec6e",
+   "id": "7c36ea5fb10d6a47",
    "store": "jumia",
-   "title": "Sarcomisr كرسي مكتب طبي من ساركوميسر مانجر - أسود وأبيض",
-   "url": "https://www.jumia.com.eg/ar/sarcomisr-manager-medical-office-chair-black-white-134559688.html",
-   "price": 1826.1,
+   "title": ".منظم دولاب معلق - 4 أرفف",
+   "url": "https://www.jumia.com.eg/ar/generic-4-shelf-hanging-closet-organizer-134526976.html",
+   "price": 199.99,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 2254.45
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 212.0
   },
   {
-   "id": "7bfeff877a12e401",
+   "id": "9e03f250c105357d",
    "store": "jumia",
-   "title": "Sarcomisr كرسي مكتب منزلي من ساركوميسر، كرسي شبكي مع مسند رأس (ظهر متوسط، وردي)",
-   "url": "https://www.jumia.com.eg/ar/sarcomisr-home-office-chair-desk-chair-mesh-chair-with-headrest-medium-back-pink-134559759.html",
-   "price": 1682.1,
+   "title": "Aldora مرتبة سولو - سوست متصلة - ارتفاع 29 سم - ضمان ٧ سنوات",
+   "url": "https://www.jumia.com.eg/ar/aldora-solo-mattress-connected-spring-height-29-cm-7-years-warranty-134342833.html",
+   "price": 3944.83,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 2076.67
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 4165.0
   },
   {
-   "id": "9d5523f6b8240d23",
+   "id": "6e34f572657e2ea5",
    "store": "jumia",
-   "title": "خزانة أدراج سوداء بارتفاع 119 سم، بستة أدراج، مناسبة لغرفة النوم أو المدخل أو غرفة المعيشة، أبعادها 60 * 40 * 119 سم.",
-   "url": "https://www.jumia.com.eg/ar/generic-chest-of-drawers-119-cm-high-black-with-6-drawers-sideboard-drawer-cabinet-for-bedroom-hallway-living-room-60-40-119-cm-134824856.html",
-   "price": 6000.0,
+   "title": "Arion خلاط يدوي 1X1 - 900 واط، موديل AR- 1-IN-1",
+   "url": "https://www.jumia.com.eg/ar/arion-hand-blender-1x1-900w-model-ar-1-in-1-133890015.html",
+   "price": 1306.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 7380.0
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 1375.0
   },
   {
-   "id": "6e5c58027fe2d456",
+   "id": "b4816329cede469f",
    "store": "jumia",
-   "title": "Khorshid خزانة التخزين الشفافة من خورشيد فانتازيا مع 5 طوابق (تيربو وشانون)",
-   "url": "https://www.jumia.com.eg/ar/khorshid-fantasia-transparent-storage-cupboard-with-5-floors-turbo-and-shannon-110923523.html",
-   "price": 2299.0,
+   "title": "Arion خلاط يدوي 3×1- 900 واط موديل AR-3in1",
+   "url": "https://www.jumia.com.eg/ar/arion-hand-blender-31-900watt-model-ar-3in1-133889801.html",
+   "price": 1496.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 2800.0
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 1575.0
   },
   {
-   "id": "8b2ee8359042e889",
+   "id": "85866d5321b8bf98",
    "store": "jumia",
-   "title": "Modern Home طاولة دراسة خشبية مصممة بعناية من فيرنيزر، محطة عمل، للكمبيوتر، اللاب توب، طاولة مكتب العمل عن بعد، مكتب ألعاب مع مساحة تخزين، حجم قياسي، 80 سم (خشب",
-   "url": "https://www.jumia.com.eg/ar/modern-home-austin-engineered-wood-study-table-with-side-storage-shelves-space-saving-computer-laptop-desk-for-home-office-writing-workstation-for-students-st-wt80-l-134962011.html",
-   "price": 989.1,
+   "title": "Aldora مرتبة رومبا - سوست متصلة - ارتفاع 25 سم - ضمان ٧ سنوات",
+   "url": "https://www.jumia.com.eg/ar/aldora-romba-mattress-connected-spring-height-25-cm-7-years-warranty-134342838.html",
+   "price": 3131.03,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 1200.0
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 3280.0
   },
   {
-   "id": "1f737d87c3af5d5e",
+   "id": "faf8fc2d3f650f18",
    "store": "jumia",
-   "title": "أرفف مكعبات خشبية، دولاب تخزين أرفف كتب طويل، وحدة عرض منظمة من الخشب الصلب قائمة بذاتها لغرفة المعيشة وخزانة كتب 6 أرفف مع بابين أبيض",
-   "url": "https://www.jumia.com.eg/ar/generic-6-tier-bookcase-with-2-doors-in-white-wooden-cube-shelves-tall-bookshelf-storage-cupboard-soild-wood-organizer-display-free-standing-unit-for-living-room-134990492.html",
-   "price": 1980.0,
+   "title": "الوطنية دولاب تخزين 5 أدوار - بلاستيك - عسلي بيج",
+   "url": "https://www.jumia.com.eg/ar/generic-al-wataniya-5-tier-storage-cupboard-plastic-honey-beige-127798746.html",
+   "price": 2150.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 2400.0
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 2250.0
   },
   {
-   "id": "4168c263969ed0d7",
+   "id": "079ad17ce9fc0a5b",
    "store": "jumia",
-   "title": "Snooze سنوز لحاف شتوي فلافي وجهين 220 * 235 سم - فرو بابلز وميكروفايبر - ماربل بيج/بيج",
-   "url": "https://www.jumia.com.eg/ar/snooze-fluffy-double-face-winter-quilt-220-x-235-cm-bubble-fur-microfiber-marble-beigebeige-135187938.html",
-   "price": 2399.0,
+   "title": "Snooze كوشن كوفر 4 قطع، 40*40 سم، تصميم جروفي",
+   "url": "https://www.jumia.com.eg/ar/snooze-cushion-cover-set-4pcs-4040-cm-grove-134283585.html",
+   "price": 459.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 2900.0
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 480.0
   },
   {
-   "id": "d4dc9d2c555c97ff",
+   "id": "7f1b848ac301f9bf",
    "store": "jumia",
-   "title": "إمفوجو طقم 3 أرفف حائط عائمة بحافة - 43 * 11 سم (16.9 بوصة) - خشب طبيعي - بني ريفي",
-   "url": "https://www.jumia.com.eg/ar/generic-emfogo-floating-wall-shelves-with-ledge-set-of-3-43-x-11-cm-16.9-in-solid-wood-rustic-brown-134826721.html",
-   "price": 350.0,
+   "title": "Aldora مرتبة سامبا - سوست متصلة - ارتفاع 23 سم - ضمان 7 سنوات",
+   "url": "https://www.jumia.com.eg/ar/aldora-samba-mattress-connected-springs-height-23-cm-7-year-warranty-134342830.html",
+   "price": 2855.17,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 417.0
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 2980.0
   },
   {
-   "id": "0d2c29568060eebe",
+   "id": "685a7e6e8d62b977",
    "store": "jumia",
-   "title": "Arion قلاية هوائية 1900 واط – 10 لتر، AR-9500AFDW",
-   "url": "https://www.jumia.com.eg/ar/arion-digital-air-fryer-xl-10l-1900w-high-power-multi-function-model-ar-9500afdw-133633379.html",
-   "price": 5449.0,
+   "title": "Arion فرن ميكروويف أريون مع شواية، تحكم رقمي، سعة 25 لتر، قدرة 1320 واط، AR-MWD-25 S، أسود",
+   "url": "https://www.jumia.com.eg/ar/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html",
+   "price": 5999.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:52Z",
-   "old_price": 6449.0
-  },
-  {
-   "id": "351763464ea9a659",
-   "store": "carrefour",
-   "title": "حفاضات الأطفال مولفيكس بريميوم اكسجين - جونيور مقاس 5 - 66 حفاضة",
-   "url": "https://www.carrefouregypt.com/mafegy/ar/baby-diapers/molfix-diaper-pr-oxygen-junior-66/p/661876",
-   "price": 474.99,
-   "currency": "EGP",
-   "in_stock": true,
-   "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
-   "old_price": 874.5
+   "checked_at": "2026-12-31T08:46:46Z",
+   "old_price": 6099.0
   },
   {
    "id": "162753754a533d66",
@@ -455,7 +443,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
+   "checked_at": "2026-12-31T08:46:47Z",
    "old_price": 845.99
   },
   {
@@ -467,7 +455,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
+   "checked_at": "2026-12-31T08:46:47Z",
    "old_price": 353.5
   },
   {
@@ -479,7 +467,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
+   "checked_at": "2026-12-31T08:46:47Z",
    "old_price": 353.5
   },
   {
@@ -491,7 +479,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
+   "checked_at": "2026-12-31T08:46:47Z",
    "old_price": 825.5
   },
   {
@@ -503,7 +491,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
+   "checked_at": "2026-12-31T08:46:47Z",
    "old_price": 193.5
   },
   {
@@ -515,7 +503,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
+   "checked_at": "2026-12-31T08:46:47Z",
    "old_price": 193.5
   },
   {
@@ -527,7 +515,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
+   "checked_at": "2026-12-31T08:46:47Z",
    "old_price": 193.5
   },
   {
@@ -539,7 +527,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
+   "checked_at": "2026-12-31T08:46:47Z",
    "old_price": 757.99
   },
   {
@@ -551,7 +539,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
+   "checked_at": "2026-12-31T08:46:47Z",
    "old_price": 744.5
   },
   {
@@ -563,7 +551,7 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
+   "checked_at": "2026-12-31T08:46:47Z",
    "old_price": 249.99
   },
   {
@@ -575,152 +563,164 @@
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:53Z",
+   "checked_at": "2026-12-31T08:46:47Z",
    "old_price": 249.99
   },
   {
-   "id": "374828299c35e31e",
-   "store": "raya",
-   "title": "Schneider Electric Universal Socket, Miluz E, 16A, 250V, 2 Pin, 1 Module, White",
-   "url": "https://www.rayashop.com/ar/schneider-electric-universal-socket-miluz-e-16a-250v-2-pin-1-module-white",
-   "price": 43.0,
+   "id": "a64fe19c3b7f6fef",
+   "store": "carrefour",
+   "title": "بابايا مناديل ناعمة للوجه - 4 طبقات - 500 منديل - 6 قطع",
+   "url": "https://www.carrefouregypt.com/mafegy/ar/facial-tissues/papia-facial-tissue-rmdn-4ply-500x6/p/627480",
+   "price": 174.99,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 47.0
+   "checked_at": "2026-12-31T08:46:47Z",
+   "old_price": 267.99
   },
   {
-   "id": "0b8a4b0eda0cea90",
+   "id": "a00d2324ef7737d0",
    "store": "raya",
-   "title": "Schneider Electric Switch, Miluz E, 1 Way, 16AX, 250V, 1 Module, White",
-   "url": "https://www.rayashop.com/ar/schneider-electric-switch-miluz-e-1-way-16ax-250v-1-module-white",
-   "price": 43.0,
+   "title": "Elios Date bulb Lamp Holder, 4 A, E14 - Black",
+   "url": "https://www.rayashop.com/ar/elios-date-bulb-lamp-holder-4-a-e14-black-33",
+   "price": 22.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 47.0
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 26.0
   },
   {
-   "id": "bda7db02fdfb81b1",
+   "id": "7734675d10416ca3",
    "store": "raya",
-   "title": "Schneider Electric Cover Frame, Miluz E, 1 Gang, White",
-   "url": "https://www.rayashop.com/ar/schneider-electric-cover-frame-miluz-e-1-gang-white",
-   "price": 43.0,
+   "title": "Schneider Electric Cover Frame, Miluz E, 3 Gang, White",
+   "url": "https://www.rayashop.com/ar/schneider-electric-cover-frame-miluz-e-3-gang-white",
+   "price": 32.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 47.0
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 37.0
   },
   {
-   "id": "5f12c03df0140518",
+   "id": "f61802bd0cdb154c",
    "store": "raya",
-   "title": "Schneider Electric Supporting Frame, Miluz E, 3 gangs, White",
-   "url": "https://www.rayashop.com/ar/schneider-electric-supporting-frame-miluz-e-3-gangs-white-148",
-   "price": 23.0,
+   "title": "Schneider Electric Cover Frame, Miluz E, 3 Gang, Ivory",
+   "url": "https://www.rayashop.com/ar/schneider-electric-cover-frame-miluz-e-3-gang-ivory",
+   "price": 32.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 25.0
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 37.0
   },
   {
-   "id": "89de44c8ddd9713e",
+   "id": "cd03e89a48d2869d",
    "store": "raya",
-   "title": "BOSCH Rotary Drill Bit, 8 mm Diameter, 80/120 mm- CYL-3",
-   "url": "https://www.rayashop.com/ar/bosch-rotary-drill-bit-8-mm-diameter-80120-mm-cyl-3-cyl-3-8mm-generalsupplies",
-   "price": 69.0,
+   "title": "Ecolink B5007 Mains Cable for Bare Batten Lamps",
+   "url": "https://www.rayashop.com/ar/ecolink-b5007-mains-cable-for-bare-batten-lamps-32",
+   "price": 71.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 74.0
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 81.0
   },
   {
-   "id": "67b6e955a89e02d2",
+   "id": "da5297a97befb881",
    "store": "raya",
-   "title": "BOSCH Rotary Drill Bit, 6 mm Diameter, 60/100 mm - CYL-3",
-   "url": "https://www.rayashop.com/ar/bosch-rotary-drill-bit-6-mm-diameter-60100-mm-cyl-3-cyl-3-6mm-generalsupplies",
-   "price": 52.0,
+   "title": "Philips LED Bulb 7W, White, E27",
+   "url": "https://www.rayashop.com/ar/philips-led-bulb-7w-white-e27-67",
+   "price": 86.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 55.0
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 98.0
   },
   {
-   "id": "043b647b76979b1f",
+   "id": "9199f591ccb75528",
    "store": "raya",
-   "title": "Earldom AUX Aduio Cable, 1 Meter, Black - ET-AUX15",
-   "url": "https://www.rayashop.com/ar/earldom-aux-aduio-cable-1-meter-black-et-aux15-4",
-   "price": 57.0,
+   "title": "Schneider Electric Cover frame, Miluz E, 2 Gangs, Square, white",
+   "url": "https://www.rayashop.com/ar/schneider-electric-cover-frame-miluz-e-2-gangs-square-white",
+   "price": 29.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 59.0
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 33.0
   },
   {
-   "id": "8247f1f760031f5a",
+   "id": "aaf6ddbabfd26315",
    "store": "raya",
-   "title": "Konnice Triple Electric Frame, Dark Silver - K3-A02",
-   "url": "https://www.rayashop.com/ar/konnice-triple-electric-frame-dark-silver-k3-a02-4676-fishawmosmar",
-   "price": 24.0,
+   "title": "Philips LED Bulb 9W, White, E27",
+   "url": "https://www.rayashop.com/ar/philips-led-bulb-9w-white-e27-65",
+   "price": 87.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 225.0
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 99.0
   },
   {
-   "id": "e6c3e7804770ffb2",
+   "id": "c95824e80e1186d4",
    "store": "raya",
-   "title": "Konnice Triple Electric Frame, Dark Cinnamon - K3-A35",
-   "url": "https://www.rayashop.com/ar/konnice-triple-electric-frame-dark-cinnamon-k3-a35-4677-fishawmosmar",
-   "price": 24.0,
+   "title": "Philips LED Spot 3.2W (Equivalent to 50 W), Warm Essential LED GU10 827 36D1PF/10",
+   "url": "https://www.rayashop.com/ar/philips-led-spot-32w-equivalent-to-50-w-warm-essential-led-gu10-827-36d1pf10-72",
+   "price": 97.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 225.0
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 110.0
   },
   {
-   "id": "0c734461718d51b4",
+   "id": "c49a9e308437f7b8",
    "store": "raya",
-   "title": "FOX Tv Wall Mount For 32-65 Inch, Black - FM-03",
-   "url": "https://www.rayashop.com/ar/fox-tv-wall-mount-for-32-65-inch-black-fm-03-18841",
-   "price": 49.0,
+   "title": "Ecolink Connection Cable for Bare Batten",
+   "url": "https://www.rayashop.com/ar/ecolink-connection-cable-for-bare-batten-51",
+   "price": 79.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 344.0
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 89.0
   },
   {
-   "id": "9dd973a9f5c9e3fe",
+   "id": "8b73ebf6854d5fe1",
    "store": "raya",
-   "title": "Mirsal Fox Cup LED Spot Bulb, 7 Watt, Warm Light - White",
-   "url": "https://www.rayashop.com/ar/mirsal-fox-cup-led-spot-bulb-7-watt-warm-light-white-103820-fishawmosmar",
-   "price": 38.0,
+   "title": "WADFOW AA Battery, 1.5 V, 4 Batteries - WJX1K05",
+   "url": "https://www.rayashop.com/ar/wadfow-aa-battery-15-v-4-batteries-wjx1k05-2",
+   "price": 67.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 240.0
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 75.0
   },
   {
-   "id": "7bd50a822dfb7992",
+   "id": "b0a6e41b3c1fe147",
    "store": "raya",
-   "title": "HERO Portable Lamp Holder - White",
-   "url": "https://www.rayashop.com/ar/hero-portable-lamp-holder-white-34",
-   "price": 40.0,
+   "title": "Schneider Electric Telephone Outlet, Miluz E, 6 Pin, 4 Wire, Mechanism With Shutter, White",
+   "url": "https://www.rayashop.com/ar/schneider-electric-telephone-outlet-miluz-e-6-pin-4-wire-mechanism-with-shutter-white",
+   "price": 97.0,
    "currency": "EGP",
    "in_stock": true,
    "ok": true,
-   "checked_at": "2026-12-31T01:48:54Z",
-   "old_price": 242.0
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 108.0
+  },
+  {
+   "id": "c1d55c728ea5ac86",
+   "store": "raya",
+   "title": "Schneider Electric Cover Frame, Miluz E, 4 Gang, White",
+   "url": "https://www.rayashop.com/ar/schneider-electric-cover-frame-miluz-e-4-gang-white",
+   "price": 72.0,
+   "currency": "EGP",
+   "in_stock": true,
+   "ok": true,
+   "checked_at": "2026-12-31T08:46:48Z",
+   "old_price": 80.0
   }
  ],
  "drops": [],
@@ -732,8 +732,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T01:48:40Z",
-   "started_at": "2026-12-31T01:48:39Z"
+   "checked_at": "2026-12-31T08:46:40Z",
+   "started_at": "2026-12-31T08:46:38Z"
   },
   {
    "store": "noon",
@@ -742,8 +742,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T01:48:42Z",
-   "started_at": "2026-12-31T01:48:40Z"
+   "checked_at": "2026-12-31T08:46:41Z",
+   "started_at": "2026-12-31T08:46:40Z"
   },
   {
    "store": "jumia",
@@ -752,8 +752,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T01:48:52Z",
-   "started_at": "2026-12-31T01:48:42Z"
+   "checked_at": "2026-12-31T08:46:46Z",
+   "started_at": "2026-12-31T08:46:41Z"
   },
   {
    "store": "carrefour",
@@ -762,8 +762,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T01:48:53Z",
-   "started_at": "2026-12-31T01:48:52Z"
+   "checked_at": "2026-12-31T08:46:47Z",
+   "started_at": "2026-12-31T08:46:46Z"
   },
   {
    "store": "raya",
@@ -772,8 +772,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T01:48:54Z",
-   "started_at": "2026-12-31T01:48:53Z"
+   "checked_at": "2026-12-31T08:46:48Z",
+   "started_at": "2026-12-31T08:46:47Z"
   }
  ],
  "stores_ok": 5,
