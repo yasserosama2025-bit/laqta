@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T08:46:48Z",
+ "updated_at": "2026-12-31T16:56:52Z",
  "schema": 1,
  "stores": [
   {
@@ -9,8 +9,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T08:46:40Z",
-   "started_at": "2026-12-31T08:46:38Z"
+   "checked_at": "2026-12-31T16:52:50Z",
+   "started_at": "2026-12-31T16:52:49Z"
   },
   {
    "store": "noon",
@@ -19,8 +19,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T08:46:41Z",
-   "started_at": "2026-12-31T08:46:40Z"
+   "checked_at": "2026-12-31T16:52:51Z",
+   "started_at": "2026-12-31T16:52:50Z"
   },
   {
    "store": "jumia",
@@ -29,18 +29,18 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T08:46:46Z",
-   "started_at": "2026-12-31T08:46:41Z"
+   "checked_at": "2026-12-31T16:52:59Z",
+   "started_at": "2026-12-31T16:52:51Z"
   },
   {
    "store": "carrefour",
    "name": "كارفور مصر",
-   "ok": true,
-   "http": 200,
-   "items": 12,
-   "note": "",
-   "checked_at": "2026-12-31T08:46:47Z",
-   "started_at": "2026-12-31T08:46:46Z"
+   "ok": false,
+   "http": 500,
+   "items": 0,
+   "note": "المتجر مرجعش رد",
+   "checked_at": "2026-12-31T16:56:51Z",
+   "started_at": "2026-12-31T16:52:59Z"
   },
   {
    "store": "raya",
@@ -49,8 +49,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T08:46:48Z",
-   "started_at": "2026-12-31T08:46:47Z"
+   "checked_at": "2026-12-31T16:56:52Z",
+   "started_at": "2026-12-31T16:56:51Z"
   }
  ]
 }
