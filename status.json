@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T22:25:28Z",
+ "updated_at": "2027-01-01T02:58:52Z",
  "schema": 1,
  "stores": [
   {
@@ -9,8 +9,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T22:25:20Z",
-   "started_at": "2026-12-31T22:24:52Z"
+   "checked_at": "2027-01-01T02:58:42Z",
+   "started_at": "2027-01-01T02:58:41Z"
   },
   {
    "store": "noon",
@@ -19,8 +19,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T22:25:21Z",
-   "started_at": "2026-12-31T22:25:20Z"
+   "checked_at": "2027-01-01T02:58:44Z",
+   "started_at": "2027-01-01T02:58:42Z"
   },
   {
    "store": "jumia",
@@ -29,18 +29,18 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T22:25:26Z",
-   "started_at": "2026-12-31T22:25:21Z"
+   "checked_at": "2027-01-01T02:58:50Z",
+   "started_at": "2027-01-01T02:58:44Z"
   },
   {
    "store": "carrefour",
    "name": "كارفور مصر",
-   "ok": true,
+   "ok": false,
    "http": 200,
-   "items": 12,
-   "note": "",
-   "checked_at": "2026-12-31T22:25:27Z",
-   "started_at": "2026-12-31T22:25:26Z"
+   "items": 0,
+   "note": "الصفحة مفيهاش أسعار",
+   "checked_at": "2027-01-01T02:58:51Z",
+   "started_at": "2027-01-01T02:58:50Z"
   },
   {
    "store": "raya",
@@ -49,8 +49,8 @@
    "http": 200,
    "items": 12,
    "note": "",
-   "checked_at": "2026-12-31T22:25:28Z",
-   "started_at": "2026-12-31T22:25:27Z"
+   "checked_at": "2027-01-01T02:58:52Z",
+   "started_at": "2027-01-01T02:58:51Z"
   }
  ]
 }
